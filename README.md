@@ -14,7 +14,7 @@ This repository accompanies the manuscript:
 > doi:10.5281/zenodo.20702473.
 
 It contains all the analysis code required to regenerate every
-numerical result and every figure of the paper. Raw OD600 kinetics for all 57 plate-runs are openly deposited at Zenodo (doi:10.5281/zenodo.21506164), as raw_OD600_kinetics_57_plate_runs.zip.;
+numerical result and every figure of the paper. Raw OD600 kinetics for all 57 plate-runs are openly deposited at Zenodo (doi:10.5281/zenodo.21506548), as raw_OD600_kinetics_57_plate_runs.zip.;
 all intermediate tables are produced deterministically by running
 the deposited scripts. The final figures and the typeset manuscript
 are not duplicated here — the paper is served by PLOS Computational
