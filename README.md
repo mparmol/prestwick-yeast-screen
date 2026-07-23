@@ -77,13 +77,11 @@ scripts create the intermediate folder automatically on first run.
 
 ## Raw data
 
-Raw OD600 kinetics for all 57 plate-runs are openly deposited at Zenodo (doi:10.5281/zenodo.21506164), as raw_OD600_kinetics_57_plate_runs.zip.
+Raw OD600 kinetics for all 57 plate-runs are openly deposited at Zenodo (doi:10.5281/zenodo.21506548), as raw_OD600_kinetics_57_plate_runs.zip.
 
 Once obtained, place the CSV files under `data/raw/` at the
 repository root, with the filename pattern
-`plate_<plate>_rep_<replicate>.csv` where `<plate>` runs from 2 to
-19 (plates 1 and 18 were excluded *a priori* on the basis of
-within-plate control CV > 45%) and `<replicate>` from 1 to 4.
+`plate_<plate>_rep_<replicate>.csv`.
 Each file has time in column 1 (hours since assay start) and 96
 OD600 columns named by well (`A1`, `A2`, …, `H12`).
 
@@ -171,8 +169,7 @@ and, if you use the analysis pipeline, the `gcscreen` package. A
 
 ```
 Parras-Moltó M, García-Ríos E. Triangulating compound effects in
-96-well growth-curve phenotypic screens. PLOS Computational
-Biology, 2026. doi:10.5281/zenodo.20702473
+96-well growth-curve phenotypic screens. doi:10.5281/zenodo.20702473
 ```
 
 ## Licences
@@ -194,5 +191,4 @@ Biology, 2026. doi:10.5281/zenodo.20702473
   Instituto de Ciencias de la Vid y del Vino (CSIC, Universidad
   de La Rioja, Gobierno de La Rioja), Logroño 26007, Spain.
 
-Issues and questions welcome via the GitHub issue tracker. Raw-data
-ts go through email to either corresponding author.
+Issues and questions welcome via the GitHub issue tracker.
