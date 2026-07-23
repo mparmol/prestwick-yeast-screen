@@ -10,16 +10,13 @@ This repository accompanies the manuscript:
 > 96-well growth-curve phenotypic screens: a benchmarked,
 > simulation-validated pipeline combining within-plate B-score
 > correction, median-of-controls normalisation and linear mixed
-> modelling*. **PLOS Computational Biology** (under review, 2026).
+> modelling*. (under review, 2026).
 > doi:10.5281/zenodo.20702473.
 
 It contains all the analysis code required to regenerate every
 numerical result and every figure of the paper. Raw OD600 kinetics for all 57 plate-runs are openly deposited at Zenodo (doi:10.5281/zenodo.21506548), as raw_OD600_kinetics_57_plate_runs.zip.;
 all intermediate tables are produced deterministically by running
-the deposited scripts. The final figures and the typeset manuscript
-are not duplicated here — the paper is served by PLOS Computational
-Biology and the production-quality figures are attached to the same
-Zenodo concept record as this repository.
+the deposited scripts.
 
 The reusable analysis pipeline is distributed separately as the R
 package [`gcscreen`][gcscreen]
