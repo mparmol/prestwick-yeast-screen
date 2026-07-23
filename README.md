@@ -14,8 +14,7 @@ This repository accompanies the manuscript:
 > doi:10.5281/zenodo.20702473.
 
 It contains all the analysis code required to regenerate every
-numerical result and every figure of the paper. The raw OD600
-recordings are available on request from the corresponding author;
+numerical result and every figure of the paper. Raw OD600 kinetics for all 57 plate-runs are openly deposited at Zenodo (doi:10.5281/zenodo.21506164), as raw_OD600_kinetics_57_plate_runs.zip.;
 all intermediate tables are produced deterministically by running
 the deposited scripts. The final figures and the typeset manuscript
 are not duplicated here — the paper is served by PLOS Computational
@@ -79,18 +78,9 @@ The folders `data/raw/` and `data/intermediate/` are not part of
 the public repository (see the next two sections); the analysis
 scripts create the intermediate folder automatically on first run.
 
-## Raw data — available on request
+## Raw data
 
-The raw OD600 kinetic recordings of the screen (57 plate-runs,
-~5,500 wells, ~60 hours per recording; ~3.4 MB as a single zip)
-are **not deposited in this public repository**. They are
-available **on reasonable request** from the corresponding author:
-
-- **Marcos Parras-Moltó** — mparmol@gmail.com
-
-Requests are answered within a few working days. The dataset is
-shared as a single zip under the CC-BY 4.0 licence (see
-`LICENSE-data`).
+Raw OD600 kinetics for all 57 plate-runs are openly deposited at Zenodo (doi:10.5281/zenodo.21506164), as raw_OD600_kinetics_57_plate_runs.zip.
 
 Once obtained, place the CSV files under `data/raw/` at the
 repository root, with the filename pattern
@@ -219,4 +209,4 @@ Biology, 2026. doi:10.5281/zenodo.20702473
   de La Rioja, Gobierno de La Rioja), Logroño 26007, Spain.
 
 Issues and questions welcome via the GitHub issue tracker. Raw-data
-requests go through email to either corresponding author.
+ts go through email to either corresponding author.
