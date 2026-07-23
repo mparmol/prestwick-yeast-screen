@@ -148,17 +148,6 @@ supplementary tables) and writes its PDF figures alongside. The
 header of every script documents the exact list of files it
 produces.
 
-### Why are the raw data not in the repository?
-
-This is a deliberate choice. The analysis is deterministic given
-the deposited code and the seed; raw kinetic recordings of this
-size would bloat both the GitHub repository and its Zenodo
-snapshot without contributing to method reproducibility.
-Researchers who wish to re-run the pipeline on the original raw
-data can obtain them by email; researchers who wish to apply the
-pipeline to their own screen can do so without any need for our
-raw data.
-
 ## Eighteen core hits
 
 The dual-convergence pipeline surfaces eighteen reproducible core
