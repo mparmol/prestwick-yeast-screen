@@ -1,0 +1,1502 @@
+== design ==
+
+ 3  4 
+16  3 
+t0 OD600 of control wells: median 0.053 (IQR 0.046-0.072); compound wells median 0.050
+control AUC per run: median of run medians 37.8 (range 18.4-58.3)
+per-run control CV (60 runs): median 12.5% IQR 11.2-14.7; >20%: 1 (L07_r1)
+compound/control median ratio per run: range 0.61-1.10; runs < 0.8: 6
+col1/col12 control ratio: median 1.11 (range 0.81-1.25)
+median relative AUC by column:
+    1     2     3     4     5     6     7     8     9    10    11    12 
+1.085 1.024 1.020 1.044 1.031 1.010 1.005 0.996 0.979 0.966 0.924 0.937 
+median relative AUC by row (compound wells):
+    A     B     C     D     E     F     G     H 
+0.921 0.945 0.998 0.986 1.034 1.016 1.035 1.011 
+
+== layout CV ==
+  layout pooled_cv_submitted_runs pooled_cv_all_runs median_run_cv max_run_cv
+1      1                     48.7               43.1          16.6       19.3
+2      2                     27.1               27.1          14.7       16.6
+3      9                     36.1               36.1          11.2       17.2
+4     18                     45.9               40.0          15.5       18.5
+  between_run_cv_of_means
+1                    47.4
+2                    29.3
+3                    41.1
+4                    41.7
+
+== variance components ==
+                                                              model component
+1                               Control wells, raw AUC, all 60 runs     run_f
+2                               Control wells, raw AUC, all 60 runs  layout_f
+3                               Control wells, raw AUC, all 60 runs  Residual
+4                         Control wells, raw AUC, submitted 51 runs     run_f
+5                         Control wells, raw AUC, submitted 51 runs  layout_f
+6                         Control wells, raw AUC, submitted 51 runs  Residual
+7  All wells, raw AUC, submitted model (replicate crossed, 51 runs)  layout_f
+8  All wells, raw AUC, submitted model (replicate crossed, 51 runs)      repl
+9  All wells, raw AUC, submitted model (replicate crossed, 51 runs)  Residual
+10         All wells, raw AUC, plate-run nested in layout (51 runs)     run_f
+11         All wells, raw AUC, plate-run nested in layout (51 runs)  layout_f
+12         All wells, raw AUC, plate-run nested in layout (51 runs)  Residual
+   variance     sd     pct
+1   55.6937 7.4628 64.0398
+2    5.9741 2.4442  6.8693
+3   25.2996 5.0299 29.0909
+4   22.0984 4.7009 32.8111
+5   20.2014 4.4946 29.9946
+6   25.0505 5.0050 37.1943
+7   40.6224 6.3736 45.9256
+8    0.0367 0.1916  0.0415
+9   47.7936 6.9133 54.0329
+10  21.3869 4.6246 24.1782
+11  33.5575 5.7929 37.9371
+12  33.5111 5.7889 37.8847
+# A tibble: 10 × 5
+   model          unit_f  run_f layout_f Residual
+   <chr>           <dbl>  <dbl>    <dbl>    <dbl>
+ 1 raw             11.0  43.0      32.4      13.6
+ 2 ctrl_median     27.3  27.5       9.00     36.2
+ 3 plate_median    40.4   0.195     0        59.4
+ 4 medoid          27.5  26.2       9.88     36.4
+ 5 bscore10_ctrl    8.86 52.2      22.0      16.9
+ 6 bscore_classic  30.0   0         0        70.0
+ 7 rz_plate        49.9   0.493     0        49.6
+ 8 rz_ctrl         31.4  27.7       4.75     36.1
+ 9 bscore12_plate  29.6   0         0        70.4
+10 bscore12_wc     28.0   0         0        72.0
+
+== normalization benchmark ==
+           method r2_rowcol_median abs_edge_interior_median
+1             raw            0.539                    0.571
+2     ctrl_median            0.539                    0.571
+3    plate_median            0.539                    0.571
+4          medoid            0.539                    0.571
+5   bscore10_ctrl            0.127                    0.037
+6  bscore_classic            0.127                    0.037
+7        rz_plate            0.539                    0.571
+8         rz_ctrl            0.539                    0.571
+9  bscore12_plate            0.131                    0.071
+10    bscore12_wc            0.136                    0.098
+   abs_ctrl_cmpd_median   icc icc_lo icc_hi mock_p05_pct mock_p01_pct
+1                 0.476 0.566  0.516  0.611           NA           NA
+2                 0.476 0.669  0.598  0.724       35.526       19.408
+3                 0.476 0.693  0.619  0.752       37.829       11.842
+4                 0.476 0.663  0.592  0.719       33.882       19.737
+5                 1.403 0.659  0.566  0.732       35.526       19.408
+6                    NA 0.736  0.653  0.792           NA           NA
+7                 0.476 0.733  0.671  0.780       38.487       14.803
+8                 0.476 0.571  0.508  0.623       35.855       20.066
+9                 0.000 0.720  0.612  0.794       14.474        3.618
+10                0.102 0.716  0.602  0.792        8.224        1.974
+
+== primary ==
+compound units 1520, names 1512, mock units 304
+prior df 2.29 ; median posterior residual SD 0.036
+FDR<0.05 28 ; calls 26 (inhib 26, enh 0); FDR<0.05 but |eff|<0.2: Benzethonium chloride 0.85; Verteporfin 0.821
+largest p among FDR<0.05: 5.61e-04
+compound p<0.05 12.0% p<0.01 4.5%
+mock: p<0.05 8.2% (25), p<0.01 2.0%, own FDR<0.05 0, embedded FDR<0.05 1, embedded calls 0, |eff|>=0.2 2, 99th pct |eff| 0.191, max 0.215, SD of means 0.051
+SD of single control well AUC_rel 0.078 ; SD of mean of 3 -> 0.045 ; 0.2 / that = 4.4
+hits:
+                                   compound layout position n_rep mean_rel
+                         Thonzonium bromide     12    12E06     3   0.0000
+                  Alexidine dihydrochloride     10    10F08     3   0.0105
+                              Cycloheximide     10    10G11     3   0.0454
+                    Ciclopirox ethanolamine      7    07G02     3   0.0455
+                                Nitroxoline     17    17G08     3   0.0808
+                     Dequalinium dichloride      5    05G09     4   0.1090
+                             Chlorquinaldol     18    18E07     4   0.1480
+                                 Thimerosal     17    17B10     3   0.1730
+                        Oxiconazole Nitrate      9    09A07     3   0.2350
+                               Lanoconazole     19    19C09     3   0.2370
+                                 Clioquinol     12    12A07     3   0.2670
+                   Amiodarone hydrochloride      6    06A10     3   0.2780
+                                  Merbromin     10    10G08     3   0.2930
+                   Amorolfine hydrochloride     16    16A08     3   0.2940
+                  Doxorubicin hydrochloride      6    06D09     3   0.3220
+                       Butoconazole nitrate      6    06A09     3   0.3860
+                   Clomiphene citrate (Z,E)      5    05H08     4   0.4010
+                            Hexachlorophene     15    15H11     3   0.4590
+                        Chicago sky blue 6B     19    19H08     3   0.5160
+                                  Tolcapone     16    16B08     3   0.5390
+ Tiratricol, 3,3',5-triiodothyroacetic acid      3    03E03     3   0.6410
+                        Ethacridine lactate     17    17E08     3   0.6470
+                                Flucytosine     12    12F05     3   0.7210
+                               Methotrexate      2    02F06     3   0.7560
+                                Zaltoprofen     18    18A08     4   0.7630
+                 1,8-Dihydroxyanthraquinone     16    16C04     3   0.7650
+        p      fdr
+ 1.37e-07 0.000152
+ 2.03e-07 0.000152
+ 6.55e-07 0.000152
+ 7.07e-06 0.000977
+ 4.13e-07 0.000152
+ 2.64e-06 0.000447
+ 9.54e-07 0.000181
+ 5.42e-07 0.000152
+ 1.70e-05 0.001850
+ 3.40e-06 0.000518
+ 6.98e-07 0.000152
+ 5.86e-07 0.000152
+ 2.17e-04 0.013700
+ 1.17e-05 0.001440
+ 1.23e-05 0.001440
+ 2.17e-05 0.002040
+ 8.00e-05 0.006080
+ 5.76e-05 0.004610
+ 1.29e-04 0.009370
+ 2.29e-05 0.002040
+ 1.40e-04 0.009690
+ 3.54e-04 0.021500
+ 3.53e-05 0.002980
+ 1.89e-04 0.012500
+ 1.85e-05 0.001880
+ 5.61e-04 0.030400
+
+== duplicates ==
+# A tibble: 16 × 5
+   compound            layout mean_rel     fdr call 
+   <chr>                <int>    <dbl>   <dbl> <lgl>
+ 1 Allopurinol             12    1.00  0.992   FALSE
+ 2 Allopurinol             17    1.00  0.980   FALSE
+ 3 Chicago sky blue 6B      6    0.780 0.0919  FALSE
+ 4 Chicago sky blue 6B     19    0.516 0.00937 TRUE 
+ 5 Cyclophosphamide        15    1.01  0.869   FALSE
+ 6 Cyclophosphamide        17    1.00  0.957   FALSE
+ 7 DO 897/99                7    0.997 0.967   FALSE
+ 8 DO 897/99               17    0.979 0.717   FALSE
+ 9 Ebselen                 10    1.00  0.985   FALSE
+10 Ebselen                 17    1.00  0.993   FALSE
+11 Loracarbef               8    1.00  0.980   FALSE
+12 Loracarbef              17    1.06  0.388   FALSE
+13 Mevastatin               8    0.983 0.664   FALSE
+14 Mevastatin              17    0.892 0.165   FALSE
+15 Rolipram                12    1.02  0.664   FALSE
+16 Rolipram                17    1.04  0.643   FALSE
+
+== optical flags ==
+                      compound layout od0_excess  mean_rel         fdr  call
+1          Chicago sky blue 6B     19     0.5395 0.5161139 0.009365138  TRUE
+2          Chicago sky blue 6B      6     0.1450 0.7798029 0.091899081 FALSE
+3            Tolonium chloride     18     0.1875 1.2037741 0.197481053 FALSE
+4 Mitoxantrone dihydrochloride      5     0.0690 1.1684076 0.536011769 FALSE
+5               Methylene blue     17     0.3205 1.0187197 0.666822818 FALSE
+
+== sensitivity ==
+       analysis runs units_tested calls primary_calls_testable
+1       primary   60         1520    26                     26
+2  submitted_51   51         1360    25                     24
+3  submitted_57   57         1520    30                     26
+4  qc_ctrlSD015   57         1520    27                     26
+5        auc100   60         1520    17                     26
+6   no_wellcorr   60         1520    27                     26
+7   ctrl_median   60         1520    25                     26
+8 bscore10_ctrl   60         1520    25                     26
+9  plate_median   60         1520    24                     26
+  recovered_primary new_calls mock_p05_pct
+1                26         0          8.2
+2                24         1          8.8
+3                26         4          9.2
+4                26         1          9.5
+5                16         1          5.3
+6                26         1         14.5
+7                21         4         35.5
+8                23         2         35.5
+9                20         4         37.8
+
+submitted core 18 called in revised primary: 18
+new hits relative to the 18 first-analysis hits: Chlorquinaldol; Chicago sky blue 6B; Tiratricol, 3,3',5-triiodothyroacetic acid; Ethacridine lactate; Flucytosine; Methotrexate; Zaltoprofen; 1,8-Dihydroxyanthraquinone 
+
+== legacy ==
+units 1352 anova 25 lmm 21 both 20
+# A tibble: 6 × 5
+  model                   set                       n   p05   p01
+  <chr>                   <chr>                 <int> <dbl> <dbl>
+1 Legacy per-compound LMM Compounds              1352   4.1   2.4
+2 Legacy per-compound LMM Mock compounds (DMSO)   272  11.4   2.9
+3 Legacy per-layout ANOVA Compounds              1352   6.3   2.7
+4 Legacy per-layout ANOVA Mock compounds (DMSO)   272  16.9   7.7
+5 Revised moderated t     Compounds              1520  12     4.5
+6 Revised moderated t     Mock compounds (DMSO)   304   8.2   2  
+
+== references ==
+                     reference n_in_library n_on_submitted_layouts
+1         R1 antifungal agents           30                     27
+2 R2 antiseptics/disinfectants           16                     14
+  revised_called submitted_core18_called
+1              6                       5
+2             10                       8
+
+== statistics ==
+                            statistic    key auroc_ref n_fdr05 ref_called
+1                Empirical AUC 0-60 h  auc60     0.779      28         17
+2               Empirical AUC 0-100 h auc100     0.750      19         13
+3 Area under fitted logistic (0-60 h)  auc_l     0.787      31         17
+4        Logistic carrying capacity k      k     0.677      14         11
+5                     Logistic rate r      r     0.612       7          2
+6                 Maximum growth rate mu_max     0.717      17         13
+7                    Tangent lag time    lag     0.641       9          8
+8                Time to dOD600 = 0.1  t_thr     0.723       6          4
+9                      dOD600 at 60 h   od60     0.723      16         11
+  mock_p05_pct
+1        8.224
+2        5.263
+3       10.197
+4        1.645
+5        9.211
+6        6.579
+7        6.908
+8        5.263
+9        5.263
+
+== kinetics ==
+
+delayed or slower growth, full yield recovered by 100 h 
+                                                      5 
+                     growth arrest (no growth by 100 h) 
+                                                     13 
+ persistent partial inhibition (reduced yield at 100 h) 
+                                                      8 
+                                     compound mean_rel auc100_rel od100_rel
+1                          Thonzonium bromide     0.00       0.01      0.00
+2                   Alexidine dihydrochloride     0.01       0.01      0.01
+3                               Cycloheximide     0.04       0.01      0.01
+4                     Ciclopirox ethanolamine     0.05       0.09      0.10
+5                                 Nitroxoline     0.08       0.04      0.05
+6                      Dequalinium dichloride     0.11       0.08      0.07
+7                              Chlorquinaldol     0.15       0.20      0.28
+8                                  Thimerosal     0.17       0.00      0.00
+9                         Oxiconazole Nitrate     0.23       0.18      0.12
+10                               Lanoconazole     0.24       0.14      0.10
+11                                 Clioquinol     0.27       0.13      0.12
+12                   Amiodarone hydrochloride     0.28       0.14      0.22
+13                                  Merbromin     0.29       0.39      0.38
+14                   Amorolfine hydrochloride     0.29       0.16      0.15
+15                  Doxorubicin hydrochloride     0.32       0.30      0.37
+16                       Butoconazole nitrate     0.39       0.12      0.09
+17                   Clomiphene citrate (Z,E)     0.40       0.44      1.05
+18                            Hexachlorophene     0.46       0.42      0.47
+19                        Chicago sky blue 6B     0.52       0.33      0.17
+20                                  Tolcapone     0.54       0.45      0.45
+21 Tiratricol, 3,3',5-triiodothyroacetic acid     0.64       0.64      0.59
+22                        Ethacridine lactate     0.65       0.83      1.01
+23                                Flucytosine     0.72       0.91      1.01
+24                               Methotrexate     0.76       0.65      0.62
+25                                Zaltoprofen     0.76       1.30      1.38
+26                 1,8-Dihydroxyanthraquinone     0.76       0.85      0.97
+                                             kinetic_class
+1                       growth arrest (no growth by 100 h)
+2                       growth arrest (no growth by 100 h)
+3                       growth arrest (no growth by 100 h)
+4                       growth arrest (no growth by 100 h)
+5                       growth arrest (no growth by 100 h)
+6                       growth arrest (no growth by 100 h)
+7   persistent partial inhibition (reduced yield at 100 h)
+8                       growth arrest (no growth by 100 h)
+9                       growth arrest (no growth by 100 h)
+10                      growth arrest (no growth by 100 h)
+11                      growth arrest (no growth by 100 h)
+12  persistent partial inhibition (reduced yield at 100 h)
+13  persistent partial inhibition (reduced yield at 100 h)
+14                      growth arrest (no growth by 100 h)
+15  persistent partial inhibition (reduced yield at 100 h)
+16                      growth arrest (no growth by 100 h)
+17 delayed or slower growth, full yield recovered by 100 h
+18  persistent partial inhibition (reduced yield at 100 h)
+19                      growth arrest (no growth by 100 h)
+20  persistent partial inhibition (reduced yield at 100 h)
+21  persistent partial inhibition (reduced yield at 100 h)
+22 delayed or slower growth, full yield recovered by 100 h
+23 delayed or slower growth, full yield recovered by 100 h
+24  persistent partial inhibition (reduced yield at 100 h)
+25 delayed or slower growth, full yield recovered by 100 h
+26 delayed or slower growth, full yield recovered by 100 h
+
+== fpca ==
+  component pve_amplitude_included pve_shape_only
+1         1                  68.03          63.13
+2         2                  17.85          19.07
+3         3                   5.52           7.88
+4         4                   3.95           3.61
+5         5                   1.80           2.27
+       unit unit_type     s1     s2 n                 compound mean_rel   fdr
+1 L17_17E08  compound -6.719 -2.307 3      Ethacridine lactate    0.647 0.022
+2 L18_18E07  compound -5.959 -3.970 1           Chlorquinaldol    0.148 0.000
+3 L09_09B11  compound -5.573 -1.947 3            Avermectin B1    0.879 0.126
+4 L06_06A10  compound -5.294 -3.130 1 Amiodarone hydrochloride    0.278 0.000
+5 L05_05A10  compound -4.778 -1.530 4    Tacrine hydrochloride    0.875 0.371
+6 L07_07G02  compound  4.128 -2.922 2  Ciclopirox ethanolamine    0.046 0.001
+   call
+1  TRUE
+2  TRUE
+3 FALSE
+4  TRUE
+5 FALSE
+6  TRUE
+
+== bayes ==
+                        [,1]                                                                                                                      
+parameters              "1893"                                                                                                                    
+max_rhat                "1.023661"                                                                                                                
+min_ess_bulk            "192.8345"                                                                                                                
+min_ess_tail            "103.3017"                                                                                                                
+divergent               "0"                                                                                                                       
+draws                   "8000"                                                                                                                    
+n_rhat_gt_1.01          "4"                                                                                                                       
+bayes_calls             "27"                                                                                                                      
+freq_calls              "26"                                                                                                                      
+both                    "25"                                                                                                                      
+bayes_only              "2"                                                                                                                       
+freq_only               "1"                                                                                                                       
+mock_bayes_calls        "0"                                                                                                                       
+mock_max_p_inhib20      "0.896125"                                                                                                                
+n_decision_units        "34"                                                                                                                      
+decision_max_rhat       "1.006912"                                                                                                                
+decision_min_ess_bulk   "767.1628"                                                                                                                
+decision_min_ess_tail   "677.9556"                                                                                                                
+rhat_gt_1.01_parameters "r_unit[L05_ctrl_A01,Intercept]; r_unit[L07_07E05,Intercept]; r_unit[L17_17A09,Intercept]; r_unit[L18_ctrl_A12,Intercept]"
+
+== simulation ==
+                 method n_iter true_hits_ge20   calls  sens_sd sensitivity
+1           legacy_both   1000         16.014   8.751 0.153604    0.542372
+2          legacy_anova   1000         16.014   9.930 0.148017    0.614750
+3               revised   1000         16.014  13.697 0.112731    0.842419
+4          revised_noWC   1000         16.014  13.733 0.112278    0.843522
+5             bscore_mt   1000         16.014   9.678 0.200071    0.584906
+6       revised_noDelta   1000         16.014  14.145 0.111872    0.848942
+7            legacy_lmm   1000         16.014  10.645 0.144884    0.631684
+8              robust_z   1000         16.014  13.242 0.107559    0.804569
+9  revised_noWC_noDelta   1000         16.014  14.395 0.112202    0.850388
+10       ctrl_median_mt   1000         16.014  13.582 0.139510    0.759022
+11          robust_z_mt   1000         16.014  18.411 0.192436    0.736522
+12       bscore_classic   1000         16.014  31.689 0.024531    0.991257
+13                 ssmd   1000         16.014 125.388 0.092423    0.867903
+14          preliminary   1000         16.014 154.410 0.028548    0.987459
+   fdr_strict_sd fdr_strict_p10 fdr_strict_p90 fdr_strict fdr_below20
+1       0.000000       0.000000       0.000000   0.000000    0.000000
+2       0.009653       0.000000       0.000000   0.000649    0.000798
+3       0.012780       0.000000       0.000000   0.002143    0.010763
+4       0.016485       0.000000       0.000000   0.003457    0.012287
+5       0.022690       0.000000       0.000000   0.004729    0.013589
+6       0.029761       0.000000       0.062500   0.013146    0.030842
+7       0.086495       0.000000       0.000000   0.015723    0.016538
+8       0.047711       0.000000       0.083333   0.024150    0.027336
+9       0.044379       0.000000       0.090909   0.026022    0.043780
+10      0.124132       0.000000       0.158772   0.049231    0.051422
+11      0.173484       0.000000       0.516129   0.284566    0.294542
+12      0.100025       0.333333       0.592593   0.461919    0.497026
+13      0.037485       0.829630       0.922233   0.880043    0.885607
+14      0.035160       0.836865       0.925017   0.884063    0.893709
+   null_call_rate_pct auroc_sd    auroc sens_matched_fdr05
+1            0.000000 0.005407 0.996963           0.889911
+2            0.000601 0.004808 0.997542           0.902577
+3            0.002268 0.001761 0.999408           0.931121
+4            0.003401 0.001988 0.999230           0.914527
+5            0.003668 0.002109 0.998319           0.734585
+6            0.015024 0.001761 0.999408           0.931121
+7            0.031927 0.007385 0.994253           0.814780
+8            0.021802 0.004721 0.997179           0.836159
+9            0.029704 0.001988 0.999230           0.914527
+10           0.086760 0.005876 0.996299           0.832915
+11           0.420368 0.006119 0.993540           0.546782
+12           0.979773 0.001567 0.999644           0.960023
+13           7.387328 0.009675 0.982639           0.199162
+14           9.143352 0.005608 0.996698           0.856904
+   sens_matched_fdr05_sd sens_matched_fdr05_p10 sens_matched_fdr05_p90
+1               0.098893               0.750000               1.000000
+2               0.095701               0.777273               1.000000
+3               0.079128               0.833333               1.000000
+4               0.084332               0.800000               1.000000
+5               0.169170               0.500000               0.937500
+6               0.079128               0.833333               1.000000
+7               0.131124               0.631579               1.000000
+8               0.107302               0.692308               1.000000
+9               0.084332               0.800000               1.000000
+10              0.117338               0.684211               1.000000
+11              0.178188               0.333333               0.777778
+12              0.056000               0.882353               1.000000
+13              0.140732               0.000000               0.390000
+14              0.103417               0.727273               1.000000
+   thr_matched_fdr05_median sens_matched_fdr10 sens_at_revised_k sens_0_20
+1                  1.356771           0.909210          0.826263  0.000000
+2                  1.524721           0.920914          0.827689  0.000460
+3                  6.544250           0.953130          0.839196  0.033067
+4                  7.045364           0.941572          0.838217  0.034020
+5                  6.909328           0.814531          0.767387  0.027203
+6                  6.544250           0.953130          0.839196  0.069951
+7                  2.264772           0.840369          0.794560  0.002546
+8                  3.083054           0.864067          0.810432  0.012198
+9                  7.045364           0.941572          0.838217  0.071463
+10                 6.469555           0.861179          0.804649  0.010060
+11                 7.803574           0.607097          0.676260  0.053213
+12                 5.084571           0.974908          0.844618  0.286889
+13                37.334328           0.211484          0.478684  0.177031
+14                 4.241351           0.884459          0.817428  0.370845
+   sens_20_40 sens_40_60 sens_60_80 sens_80_100 mock_p05
+1    0.017673   0.369716   0.824457    0.969938 0.127214
+2    0.107811   0.545692   0.842184    0.970517 0.127214
+3    0.540985   0.870970   0.973045    0.992205 0.127214
+4    0.538948   0.876568   0.974191    0.992545 0.127214
+5    0.361662   0.589673   0.686440    0.710930 0.127214
+6    0.565407   0.870970   0.973045    0.992205 0.127214
+7    0.064791   0.522618   0.954657    0.999421 0.127214
+8    0.331507   0.903949   0.996312    1.000000 0.127214
+9    0.565220   0.876568   0.974191    0.992545 0.127214
+10   0.242988   0.820761   0.993209    1.000000 0.127214
+11   0.432916   0.750950   0.863325    0.902305 0.127214
+12   0.963018   1.000000   1.000000    1.000000 0.127214
+13   0.574827   0.908555   0.997922    1.000000 0.127214
+14   0.946906   0.999744   1.000000    1.000000 0.127214
+
+== spike-in ==
+        type   stat               method auroc_sd  auroc sensitivity bg_calls
+1  amplitude auc100          revised_FDR   0.0147 0.9834      0.7362    0.525
+2  amplitude  auc60       bscore_classic   0.0106 0.9864      0.8900   34.675
+3  amplitude  auc60            bscore_mt   0.0098 0.9813      0.4762    1.700
+4  amplitude  auc60       ctrl_median_mt   0.0247 0.9639      0.7412    8.675
+5  amplitude  auc60         legacy_anova   0.0215 0.9657      0.6038    1.025
+6  amplitude  auc60          legacy_both   0.0226 0.9605      0.5175    0.000
+7  amplitude  auc60           legacy_lmm   0.0220 0.9492      0.5738    0.975
+8  amplitude  auc60          preliminary   0.0237 0.9555      0.8825  225.075
+9  amplitude  auc60              revised   0.0111 0.9875      0.7612    0.150
+10 amplitude  auc60          revised_FDR   0.0177 0.9786      0.7575    1.875
+11 amplitude  auc60      revised_noDelta   0.0111 0.9875      0.8038    4.700
+12 amplitude  auc60         revised_noWC   0.0106 0.9869      0.7638    0.775
+13 amplitude  auc60 revised_noWC_noDelta   0.0106 0.9869      0.8050    5.225
+14 amplitude  auc60             robust_z   0.0210 0.9658      0.6775    3.775
+15 amplitude  auc60          robust_z_mt   0.0212 0.9580      0.7850   34.775
+16 amplitude  auc60                 ssmd   0.0273 0.9553      0.8400  211.175
+17 amplitude  auc_l          revised_FDR   0.0183 0.9765      0.7725    2.000
+18 amplitude      k          revised_FDR   0.0305 0.9666      0.6462    0.000
+19 amplitude    lag          revised_FDR   0.0667 0.4890      0.0000    0.000
+20 amplitude mu_max          revised_FDR   0.0334 0.9390      0.3425    0.000
+21 amplitude   od60          revised_FDR   0.0220 0.9826      0.6925    0.075
+22 amplitude      r          revised_FDR   0.0727 0.5107      0.0063    8.825
+23 amplitude  t_thr          revised_FDR   0.0401 0.9105      0.2325    0.025
+24       lag auc100          revised_FDR   0.0265 0.9646      0.5150    0.375
+25       lag  auc60       bscore_classic   0.0064 0.9942      0.9462   33.750
+26       lag  auc60            bscore_mt   0.0072 0.9876      0.5275    1.550
+27       lag  auc60       ctrl_median_mt   0.0131 0.9842      0.8488    9.000
+28       lag  auc60         legacy_anova   0.0114 0.9864      0.7675    1.075
+29       lag  auc60          legacy_both   0.0128 0.9838      0.7025    0.100
+30       lag  auc60           legacy_lmm   0.0139 0.9776      0.7500    1.300
+31       lag  auc60          preliminary   0.0141 0.9804      0.9475  224.925
+32       lag  auc60              revised   0.0047 0.9956      0.8650    0.175
+33       lag  auc60          revised_FDR   0.0100 0.9920      0.8562    2.075
+34       lag  auc60      revised_noDelta   0.0047 0.9956      0.8900    4.800
+35       lag  auc60         revised_noWC   0.0059 0.9947      0.8712    0.900
+36       lag  auc60 revised_noWC_noDelta   0.0059 0.9947      0.8912    5.650
+37       lag  auc60             robust_z   0.0103 0.9857      0.8200    3.450
+38       lag  auc60          robust_z_mt   0.0106 0.9773      0.8738   33.775
+39       lag  auc60                 ssmd   0.0121 0.9769      0.8912  211.350
+40       lag  auc_l          revised_FDR   0.0108 0.9918      0.8675    2.050
+41       lag      k          revised_FDR   0.0497 0.6943      0.0538    0.000
+42       lag    lag          revised_FDR   0.0225 0.9701      0.4288    0.275
+43       lag mu_max          revised_FDR   0.0753 0.6948      0.0788    0.000
+44       lag   od60          revised_FDR   0.0622 0.8070      0.2013    0.025
+45       lag      r          revised_FDR   0.0711 0.6421      0.0263    5.650
+46       lag  t_thr          revised_FDR   0.0046 0.9961      0.6575    0.950
+47      rate auc100          revised_FDR   0.0434 0.9367      0.4375    0.075
+48      rate  auc60       bscore_classic   0.0136 0.9865      0.9112   34.300
+49      rate  auc60            bscore_mt   0.0140 0.9785      0.4700    1.525
+50      rate  auc60       ctrl_median_mt   0.0231 0.9698      0.7612    8.575
+51      rate  auc60         legacy_anova   0.0203 0.9730      0.6875    0.975
+52      rate  auc60          legacy_both   0.0216 0.9689      0.6400    0.000
+53      rate  auc60           legacy_lmm   0.0221 0.9612      0.7012    1.100
+54      rate  auc60          preliminary   0.0241 0.9678      0.9188  224.950
+55      rate  auc60              revised   0.0128 0.9873      0.7688    0.075
+56      rate  auc60          revised_FDR   0.0226 0.9788      0.7238    2.000
+57      rate  auc60      revised_noDelta   0.0128 0.9873      0.7900    4.475
+58      rate  auc60         revised_noWC   0.0130 0.9863      0.7725    0.625
+59      rate  auc60 revised_noWC_noDelta   0.0130 0.9863      0.7950    5.000
+60      rate  auc60             robust_z   0.0186 0.9745      0.7750    3.600
+61      rate  auc60          robust_z_mt   0.0201 0.9615      0.8000   33.150
+62      rate  auc60                 ssmd   0.0223 0.9565      0.8250  211.475
+63      rate  auc_l          revised_FDR   0.0225 0.9775      0.7512    1.925
+64      rate      k          revised_FDR   0.0525 0.7009      0.0925    0.000
+65      rate    lag          revised_FDR   0.0472 0.8862      0.0813    0.000
+66      rate mu_max          revised_FDR   0.0511 0.8608      0.2700    0.000
+67      rate   od60          revised_FDR   0.0549 0.8373      0.3200    0.000
+68      rate      r          revised_FDR   0.0580 0.8423      0.2975   10.825
+69      rate  t_thr          revised_FDR   0.0308 0.9694      0.6950    1.200
+
+== simulation scenarios (R2) ==
+                   scenario         method sensitivity fdr_strict
+1         2 runs per layout bscore_classic    0.980919   0.675541
+2         2 runs per layout      bscore_mt    0.110869   0.000000
+3         2 runs per layout ctrl_median_mt    0.221751   0.030385
+4         2 runs per layout    legacy_both    0.422933   0.000000
+5         2 runs per layout        revised    0.311242   0.000000
+6         2 runs per layout   revised_noWC    0.302362   0.000000
+7         2 runs per layout    robust_z_mt    0.462788   0.123773
+8         4 runs per layout bscore_classic    0.995449   0.353599
+9         4 runs per layout      bscore_mt    0.655759   0.000714
+10        4 runs per layout ctrl_median_mt    0.830385   0.070701
+11        4 runs per layout    legacy_both    0.610039   0.000000
+12        4 runs per layout        revised    0.882323   0.000000
+13        4 runs per layout   revised_noWC    0.891113   0.000500
+14        4 runs per layout    robust_z_mt    0.890481   0.379617
+15        6 runs per layout bscore_classic    0.994433   0.190376
+16        6 runs per layout      bscore_mt    0.945591   0.000000
+17        6 runs per layout ctrl_median_mt    0.953321   0.281310
+18        6 runs per layout    legacy_both    0.742562   0.000000
+19        6 runs per layout        revised    0.957860   0.000000
+20        6 runs per layout   revised_noWC    0.954163   0.000000
+21        6 runs per layout    robust_z_mt    0.958236   0.305630
+22                 baseline bscore_classic    0.987324   0.483385
+23                 baseline      bscore_mt    0.588091   0.003611
+24                 baseline ctrl_median_mt    0.772740   0.055870
+25                 baseline    legacy_both    0.556445   0.000000
+26                 baseline        revised    0.843580   0.003750
+27                 baseline   revised_noWC    0.846549   0.004226
+28                 baseline    robust_z_mt    0.706902   0.262949
+29            hit rate 0.5% bscore_classic    0.991833   0.718842
+30            hit rate 0.5%      bscore_mt    0.441079   0.008750
+31            hit rate 0.5% ctrl_median_mt    0.643516   0.053825
+32            hit rate 0.5%    legacy_both    0.451269   0.008333
+33            hit rate 0.5%        revised    0.751190   0.001429
+34            hit rate 0.5%   revised_noWC    0.752651   0.001429
+35            hit rate 0.5%    robust_z_mt    0.591452   0.255827
+36            hit rate 1.7% bscore_classic    0.991196   0.407090
+37            hit rate 1.7%      bscore_mt    0.615046   0.001527
+38            hit rate 1.7% ctrl_median_mt    0.787157   0.041261
+39            hit rate 1.7%    legacy_both    0.553932   0.000000
+40            hit rate 1.7%        revised    0.856509   0.002500
+41            hit rate 1.7%   revised_noWC    0.858315   0.004470
+42            hit rate 1.7%    robust_z_mt    0.764481   0.245092
+43              hit rate 3% bscore_classic    0.984756   0.247238
+44              hit rate 3%      bscore_mt    0.667696   0.005472
+45              hit rate 3% ctrl_median_mt    0.822400   0.049867
+46              hit rate 3%    legacy_both    0.590917   0.000476
+47              hit rate 3%        revised    0.892345   0.002554
+48              hit rate 3%   revised_noWC    0.895074   0.003766
+49              hit rate 3%    robust_z_mt    0.784124   0.185536
+50              hit rate 6% bscore_classic    0.980195   0.120704
+51              hit rate 6%      bscore_mt    0.708126   0.004723
+52              hit rate 6% ctrl_median_mt    0.879623   0.088389
+53              hit rate 6%    legacy_both    0.620345   0.000714
+54              hit rate 6%        revised    0.905383   0.002125
+55              hit rate 6%   revised_noWC    0.907935   0.003100
+56              hit rate 6%    robust_z_mt    0.830789   0.118900
+57 non-additive edge effect bscore_classic    0.990177   0.484020
+58 non-additive edge effect      bscore_mt    0.614212   0.003171
+59 non-additive edge effect ctrl_median_mt    0.727767   0.556080
+60 non-additive edge effect    legacy_both    0.431390   0.008714
+61 non-additive edge effect        revised    0.831627   0.000900
+62 non-additive edge effect   revised_noWC    0.837241   0.001222
+63 non-additive edge effect    robust_z_mt    0.831204   0.653974
+64               offsets x0 bscore_classic    0.997286   0.519752
+65               offsets x0      bscore_mt    0.415011   0.000000
+66               offsets x0 ctrl_median_mt    0.766013   0.034576
+67               offsets x0    legacy_both    0.545005   0.000000
+68               offsets x0        revised    0.828176   0.000000
+69               offsets x0   revised_noWC    0.830370   0.000000
+70               offsets x0    robust_z_mt    0.683025   0.176039
+71             offsets x0.5 bscore_classic    0.995097   0.468217
+72             offsets x0.5      bscore_mt    0.463442   0.000000
+73             offsets x0.5 ctrl_median_mt    0.754781   0.026683
+74             offsets x0.5    legacy_both    0.535611   0.000000
+75             offsets x0.5        revised    0.833801   0.000000
+76             offsets x0.5   revised_noWC    0.838044   0.000000
+77             offsets x0.5    robust_z_mt    0.716157   0.221674
+78             offsets x1.5 bscore_classic    0.984775   0.515393
+79             offsets x1.5      bscore_mt    0.683996   0.032230
+80             offsets x1.5 ctrl_median_mt    0.746944   0.062755
+81             offsets x1.5    legacy_both    0.518616   0.000000
+82             offsets x1.5        revised    0.850867   0.011781
+83             offsets x1.5   revised_noWC    0.850739   0.019135
+84             offsets x1.5    robust_z_mt    0.759429   0.402833
+85               offsets x2 bscore_classic    0.963512   0.542280
+86               offsets x2      bscore_mt    0.846369   0.164247
+87               offsets x2 ctrl_median_mt    0.754984   0.132093
+88               offsets x2    legacy_both    0.520441   0.000000
+89               offsets x2        revised    0.898276   0.123960
+90               offsets x2   revised_noWC    0.901859   0.140333
+91               offsets x2    robust_z_mt    0.812255   0.491150
+92    well bias permuted x2 bscore_classic    0.988181   0.566339
+93    well bias permuted x2      bscore_mt    0.711408   0.040235
+94    well bias permuted x2 ctrl_median_mt    0.769427   0.054686
+95    well bias permuted x2    legacy_both    0.520872   0.000000
+96    well bias permuted x2        revised    0.861873   0.001053
+97    well bias permuted x2   revised_noWC    0.866054   0.026903
+98    well bias permuted x2    robust_z_mt    0.769534   0.332780
+   sens_matched_fdr05 mock_p05
+1            0.905645 0.083026
+2            0.613836 0.083026
+3            0.724789 0.083026
+4            0.816627 0.083026
+5            0.808114 0.083026
+6            0.792945 0.083026
+7            0.599442 0.083026
+8            0.974245 0.152171
+9            0.728873 0.152171
+10           0.857228 0.152171
+11           0.931899 0.152171
+12           0.939773 0.152171
+13           0.927755 0.152171
+14           0.531275 0.152171
+15           0.984567 0.213816
+16           0.840090 0.213816
+17           0.884876 0.213816
+18           0.953352 0.213816
+19           0.972871 0.213816
+20           0.953336 0.213816
+21           0.491715 0.213816
+22           0.949702 0.123289
+23           0.752830 0.123289
+24           0.833191 0.123289
+25           0.900856 0.123289
+26           0.923208 0.123289
+27           0.910589 0.123289
+28           0.578298 0.123289
+29           0.959770 0.125954
+30           0.751162 0.125954
+31           0.794385 0.125954
+32           0.886306 0.125954
+33           0.937948 0.125954
+34           0.920103 0.125954
+35           0.552710 0.125954
+36           0.965796 0.127401
+37           0.776787 0.127401
+38           0.850984 0.127401
+39           0.895876 0.127401
+40           0.942356 0.127401
+41           0.933017 0.127401
+42           0.555726 0.127401
+43           0.968419 0.129276
+44           0.795946 0.129276
+45           0.861977 0.129276
+46           0.896794 0.129276
+47           0.954397 0.129276
+48           0.946154 0.129276
+49           0.613442 0.129276
+50           0.976874 0.128618
+51           0.852839 0.128618
+52           0.874422 0.128618
+53           0.923335 0.128618
+54           0.967079 0.128618
+55           0.958327 0.128618
+56           0.698850 0.128618
+57           0.945595 0.114474
+58           0.705785 0.114474
+59           0.793291 0.114474
+60           0.851364 0.114474
+61           0.939145 0.114474
+62           0.908105 0.114474
+63           0.457349 0.114474
+64           0.965601 0.026217
+65           0.776396 0.026217
+66           0.860477 0.026217
+67           0.890067 0.026217
+68           0.966104 0.026217
+69           0.957984 0.026217
+70           0.590380 0.026217
+71           0.973011 0.051645
+72           0.756482 0.051645
+73           0.850465 0.051645
+74           0.910511 0.051645
+75           0.964847 0.051645
+76           0.950470 0.051645
+77           0.571811 0.051645
+78           0.932707 0.216053
+79           0.689059 0.216053
+80           0.801037 0.216053
+81           0.860159 0.216053
+82           0.880507 0.216053
+83           0.869421 0.216053
+84           0.536621 0.216053
+85           0.899022 0.291941
+86           0.609615 0.291941
+87           0.782320 0.291941
+88           0.843969 0.291941
+89           0.811213 0.291941
+90           0.801765 0.291941
+91           0.511562 0.291941
+92           0.945631 0.134474
+93           0.608536 0.134474
+94           0.834062 0.134474
+95           0.876225 0.134474
+96           0.937276 0.134474
+97           0.835191 0.134474
+98           0.595393 0.134474
+
+== real calls by method ==
+                 method calls shared_with_revised reference_compounds_called
+1               revised    26                  26                         16
+2       revised_noDelta    28                  26                         17
+3          revised_noWC    27                  26                         17
+4  revised_noWC_noDelta    29                  26                         18
+5        ctrl_median_mt    25                  21                         16
+6        bscore_classic    80                  26                         24
+7             bscore_mt    23                  18                         12
+8              robust_z    29                  22                         16
+9           robust_z_mt    64                  23                         18
+10                 ssmd   237                  22                         20
+11          preliminary   266                  25                         27
+12         legacy_anova    22                  22                         15
+13           legacy_lmm    27                  21                         16
+14          legacy_both    20                  20                         14
+   edge_fraction
+1      0.4230769
+2      0.3928571
+3      0.4074074
+4      0.3793103
+5      0.4800000
+6      0.4625000
+7      0.3478261
+8      0.4827586
+9      0.6406250
+10     0.4683544
+11     0.5150376
+12     0.4545455
+13     0.5185185
+14     0.5000000
+
+== r2_A_leave_one_out_null ==
+                                                          analysis mock_p05_pct
+1                      Primary (well in its own row/column effect)       8.2237
+2 Leave-one-out median polish (well excluded from its own effects)       8.8816
+  mock_p01_pct mock_own_fdr05 mock_embedded_calls mock_absdev_p99 mock_sd_means
+1       1.9737              0                   0          0.1910        0.0513
+2       1.9737              0                   0          0.2152        0.0610
+  library_p05_pct calls shared_with_primary
+1         12.0395    26                  26
+2         13.7500    30                  26
+                                                    new_calls lost_calls
+1                                                                     NA
+2 Flufenamic acid; Haloprogin; Chicago sky blue 6B; Bithionol         NA
+
+== r2_B_threshold_crossvalidation ==
+  rule                          scheme thr_median thr_min thr_max
+1  p99 leave-one-layout-out (19 folds)     0.1922  0.1724  0.1922
+2  p99      random half-splits (1,000)     0.1905  0.1368  0.2034
+3  sd4 leave-one-layout-out (19 folds)     0.2075  0.1907  0.2099
+4  sd4      random half-splits (1,000)     0.2051  0.1759  0.2324
+  heldout_mock_units heldout_mock_calls heldout_call_rate_pct
+1                304              0.000                0.0000
+2                152              0.330                0.2171
+3                304              0.000                0.0000
+4                152              0.112                0.0737
+  library_calls_median library_calls_min library_calls_max
+1                   26                26                27
+2                   26                26                28
+3                   26                26                26
+4                   26                23                27
+                                                                        note
+1 thr = 99th percentile of |mean AUC_rel - 1| of the training mock compounds
+2                                                                           
+3            thr = 4 x SD of the mean AUC_rel of the training mock compounds
+4                                                                           
+
+== r2_B_threshold_grid ==
+  threshold library_calls mock_embedded_calls mock_absdev_ge
+1     0.100            28                   1             23
+2     0.125            28                   1             11
+3     0.150            27                   1              8
+4     0.175            27                   1              5
+5     0.200            26                   0              2
+6     0.225            26                   0              0
+7     0.250            23                   0              0
+8     0.275            23                   0              0
+9     0.300            22                   0              0
+
+== r2_C_reference_level ==
+                                       analysis mock_p05_pct mock_p01_pct
+1           Plate centre (AUC_rel = 1), primary       8.2237       1.9737
+2 Corrected DMSO controls of the same plate-run       8.5526       1.6447
+  mock_own_fdr05 mock_embedded_calls mock_absdev_p99 mock_sd_means
+1              0                   0          0.1910        0.0513
+2              0                   0          0.1891        0.0513
+  library_p05_pct calls shared_with_primary       new_calls lost_calls
+1         12.0395    26                  26                         NA
+2         12.2368    27                  26 Flufenamic acid         NA
+  ctrl_median_of_run_medians ctrl_run_median_min ctrl_run_median_max
+1                     1.0002              0.9859              1.0275
+2                     1.0002              0.9859              1.0275
+
+== r2_D_floor ==
+                analysis mock_p05_pct mock_p01_pct mock_own_fdr05
+1 Floored at 0 (primary)       8.2237       1.9737              0
+2            Not floored       8.2237       1.9737              0
+  mock_embedded_calls mock_absdev_p99 mock_sd_means library_p05_pct calls
+1                   0           0.191        0.0513         12.0395    26
+2                   0           0.191        0.0513         12.1711    26
+  shared_with_primary new_calls lost_calls prior_s0 prior_df
+1                  26        NA         NA   0.0363   2.2859
+2                  26        NA         NA   0.0364   2.2902
+  prior_s0_without_allzero_units prior_df_without_allzero_units floored_wells
+1                         0.0363                         2.2859             6
+2                             NA                             NA             0
+  units_with_floored_wells units_all_wells_floored
+1                        3                       1
+2                        0                       0
+
+== r2_E_kinetic_class_stability ==
+                                     compound od100_rel      class_primary
+1                          Thonzonium bromide     0.003             arrest
+2                   Alexidine dihydrochloride     0.009             arrest
+3                               Cycloheximide     0.013             arrest
+4                     Ciclopirox ethanolamine     0.095             arrest
+5                                 Nitroxoline     0.051             arrest
+6                      Dequalinium dichloride     0.070             arrest
+7                              Chlorquinaldol     0.281            partial
+8                                  Thimerosal     0.000             arrest
+9                         Oxiconazole Nitrate     0.125             arrest
+10                               Lanoconazole     0.102             arrest
+11                                 Clioquinol     0.125             arrest
+12                   Amiodarone hydrochloride     0.225            partial
+13                                  Merbromin     0.385            partial
+14                   Amorolfine hydrochloride     0.147             arrest
+15                  Doxorubicin hydrochloride     0.373            partial
+16                       Butoconazole nitrate     0.088             arrest
+17                   Clomiphene citrate (Z,E)     1.053 delayed, recovered
+18                            Hexachlorophene     0.472            partial
+19                        Chicago sky blue 6B     0.171             arrest
+20                                  Tolcapone     0.447            partial
+21 Tiratricol, 3,3',5-triiodothyroacetic acid     0.586            partial
+22                        Ethacridine lactate     1.008 delayed, recovered
+23                                Flucytosine     1.011 delayed, recovered
+24                               Methotrexate     0.615            partial
+25                                Zaltoprofen     1.378 delayed, recovered
+26                 1,8-Dihydroxyanthraquinone     0.966 delayed, recovered
+   same_class_pct
+1             100
+2             100
+3             100
+4             100
+5             100
+6             100
+7              80
+8             100
+9              80
+10             80
+11             80
+12             60
+13            100
+14             80
+15            100
+16            100
+17            100
+18            100
+19             60
+20            100
+21            100
+22            100
+23            100
+24            100
+25            100
+26            100
+
+== r2_E_kinetic_cutoffs ==
+   arrest_cut recovered_cut arrest partial delayed_recovered changed_vs_primary
+1        0.10          0.70      8      13                 5                  5
+2        0.15          0.70     12       9                 5                  1
+3        0.20          0.70     13       8                 5                  0
+4        0.25          0.70     14       7                 5                  1
+5        0.30          0.70     15       6                 5                  2
+6        0.10          0.75      8      13                 5                  5
+7        0.15          0.75     12       9                 5                  1
+8        0.20          0.75     13       8                 5                  0
+9        0.25          0.75     14       7                 5                  1
+10       0.30          0.75     15       6                 5                  2
+11       0.10          0.80      8      13                 5                  5
+12       0.15          0.80     12       9                 5                  1
+13       0.20          0.80     13       8                 5                  0
+14       0.25          0.80     14       7                 5                  1
+15       0.30          0.80     15       6                 5                  2
+16       0.10          0.85      8      13                 5                  5
+17       0.15          0.85     12       9                 5                  1
+18       0.20          0.85     13       8                 5                  0
+19       0.25          0.85     14       7                 5                  1
+20       0.30          0.85     15       6                 5                  2
+21       0.10          0.90      8      13                 5                  5
+22       0.15          0.90     12       9                 5                  1
+23       0.20          0.90     13       8                 5                  0
+24       0.25          0.90     14       7                 5                  1
+25       0.30          0.90     15       6                 5                  2
+
+== r2_external_antifungal_potency ==
+                   compound layouts mean_rel       fdr called n_records
+1   Ciclopirox ethanolamine       7   0.0455 0.0009774   TRUE         0
+2       Oxiconazole Nitrate       9   0.2349 0.0018500   TRUE         0
+3              Lanoconazole      19   0.2367 0.0005175   TRUE         0
+4  Amorolfine hydrochloride      16   0.2941 0.0014390   TRUE         0
+5      Butoconazole nitrate       6   0.3861 0.0020430   TRUE         0
+6               Tioconazole       2   0.7058 0.4278000  FALSE         0
+7               Flucytosine      12   0.7215 0.0029840   TRUE         5
+8       Sulconazole nitrate      11   0.8058 0.1292000  FALSE         0
+9                Haloprogin       6   0.8066 0.0701400  FALSE         0
+10                Nystatine       7   0.8457 0.5360000  FALSE         3
+11 Butenafine Hydrochloride       8   0.8688 0.1693000  FALSE         0
+12              Terbinafine      16   0.9233 0.5627000  FALSE         3
+13             Voriconazole       8   0.9263 0.5677000  FALSE        13
+14             Ketoconazole       5   0.9566 0.4704000  FALSE        20
+15  Naftifine hydrochloride      14   0.9606 0.5015000  FALSE         0
+16             Itraconazole       8   0.9699 0.6071000  FALSE         6
+17               Tolnaftate       1   0.9787 0.5837000  FALSE         0
+18        Econazole nitrate       4   0.9889 0.8559000  FALSE         1
+19            Chlormidazole      18   0.9906 0.9111000  FALSE         0
+20             Griseofulvin       3   0.9951 0.9369000  FALSE         1
+21    Sertaconazole nitrate      14   1.0020 0.9699000  FALSE         0
+22               Climbazole      17   1.0080 0.9009000  FALSE         0
+23              Fluconazole      15   1.0110 0.7939000  FALSE        77
+24           Amphotericin B       6   1.0130 0.8672000  FALSE        55
+25               Bifonazole      15   1.0220 0.7172000  FALSE         1
+26              Terconazole       7   1.0260 0.7779000  FALSE         0
+27               Miconazole       1   1.0270 0.6565000  FALSE        18
+28             Enilconazole      13   1.0320 0.5360000  FALSE         0
+29             Clotrimazole       4   1.0340 0.5953000  FALSE        11
+30              Isoconazole       2   1.0540 0.4424000  FALSE         0
+   n_documents median_uM  min_uM   max_uM mwt_parent screen_ug_per_mL_10uM
+1            0        NA      NA       NA         NA                    NA
+2            0        NA      NA       NA         NA                    NA
+3            0        NA      NA       NA         NA                    NA
+4            0        NA      NA       NA         NA                    NA
+5            0        NA      NA       NA         NA                    NA
+6            0        NA      NA       NA         NA                    NA
+7            4   15.4900  0.9296   48.030      129.1                  1.29
+8            0        NA      NA       NA         NA                    NA
+9            0        NA      NA       NA         NA                    NA
+10           3 1350.0000 14.1000 1350.000         NA                    NA
+11           0        NA      NA       NA         NA                    NA
+12           3   10.7100  1.7160   13.380      291.4                  2.91
+13           8    0.3578  0.0429   75.000      349.3                  3.49
+14          20    4.2340  0.9032   15.520      531.4                  5.31
+15           0        NA      NA       NA         NA                    NA
+16           5    2.1260  0.7086    5.668      705.6                  7.06
+17           0        NA      NA       NA         NA                    NA
+18           1   20.9600 20.9600   20.960      381.7                  3.82
+19           0        NA      NA       NA         NA                    NA
+20           1    5.3860  5.3860    5.386      352.8                  3.53
+21           0        NA      NA       NA         NA                    NA
+22           0        NA      NA       NA         NA                    NA
+23          68   13.0600  0.0500 1672.000      306.3                  3.06
+24          48    0.8657  0.0649  108.200      924.1                  9.24
+25           1   19.9700 19.9700   19.970      310.4                  3.10
+26           0        NA      NA       NA         NA                    NA
+27          14    7.5100  0.2403   76.900      416.1                  4.16
+28           0        NA      NA       NA         NA                    NA
+29          11    2.9000  0.1740   72.500      344.8                  3.45
+30           0        NA      NA       NA         NA                    NA
+                 published
+1         no ChEMBL record
+2         no ChEMBL record
+3         no ChEMBL record
+4         no ChEMBL record
+5         no ChEMBL record
+6         no ChEMBL record
+7   median potency > 10 uM
+8         no ChEMBL record
+9         no ChEMBL record
+10  median potency > 10 uM
+11        no ChEMBL record
+12  median potency > 10 uM
+13 median potency <= 10 uM
+14 median potency <= 10 uM
+15        no ChEMBL record
+16 median potency <= 10 uM
+17        no ChEMBL record
+18  median potency > 10 uM
+19        no ChEMBL record
+20 median potency <= 10 uM
+21        no ChEMBL record
+22        no ChEMBL record
+23  median potency > 10 uM
+24 median potency <= 10 uM
+25  median potency > 10 uM
+26        no ChEMBL record
+27 median potency <= 10 uM
+28        no ChEMBL record
+29 median potency <= 10 uM
+30        no ChEMBL record
+
+== r2_external_chembl_compounds ==
+                                  compound layouts chembl_parent n_records
+1                             Voriconazole       8     CHEMBL638        13
+2                            Cycloheximide      10  CHEMBL123292        10
+3                           Amphotericin B       6  CHEMBL267345        55
+4                             Itraconazole       8   CHEMBL64391         6
+5                             Clotrimazole       4     CHEMBL104        11
+6                     Benztropine mesylate      15 CHEMBL1201203         1
+7                             Ketoconazole       5  CHEMBL157101        20
+8                             Griseofulvin       3     CHEMBL562         1
+9                               Miconazole       1      CHEMBL91        18
+10                          5-fluorouracil      15     CHEMBL185         1
+11               Doxorubicin hydrochloride       6   CHEMBL53463         1
+12                             Terbinafine      16     CHEMBL822         3
+13                             Fluconazole      15     CHEMBL106        77
+14                             Flucytosine      12    CHEMBL1463         5
+15                     Perhexiline maleate       4   CHEMBL75880         1
+16                              Bifonazole      15  CHEMBL277535         1
+17                       Econazole nitrate       4     CHEMBL808         1
+18                  Ampicillin sodium salt      17     CHEMBL174         1
+19                   Ampicillin trihydrate       2     CHEMBL174         1
+20            Chlorpromazine hydrochloride       1      CHEMBL71         3
+21                       Tamoxifen citrate       2      CHEMBL83         1
+22      Quinacrine dihydrochloride hydrate       4    CHEMBL7568         2
+23                Clomiphene citrate (Z,E)       5 CHEMBL2355051         1
+24                Vancomycin hydrochloride       7  CHEMBL262777         1
+25                              Paclitaxel       2  CHEMBL428647         2
+26                               Ofloxacin       3      CHEMBL33         1
+27                           Metronidazole       2     CHEMBL137         1
+28                     Pilocarpine nitrate       6     CHEMBL550         1
+29                            Moxifloxacin      15      CHEMBL32         1
+30 Ciprofloxacin hydrochloride monohydrate       2       CHEMBL8         1
+31                             Kanamycin B      19     CHEMBL176         1
+32                 Chloroquine diphosphate       7      CHEMBL76         1
+33                             Hymecromone      12   CHEMBL12208         1
+34                              Colchicine       5     CHEMBL107         1
+35                               Nystatine       7 CHEMBL5465559         3
+36                         Chloramphenicol       1     CHEMBL130         1
+37                             Norfloxacin       3       CHEMBL9         3
+38                            Tiabendazole       7     CHEMBL625         1
+   n_documents                types median_uM    min_uM   max_uM         class
+1            8       IC50;MIC;MIC50    0.3578    0.0429   75.000   active_le10
+2            6             IC50;MIC    0.4512    0.0320    7.109   active_le10
+3           48 IC50;MIC;MIC50;MIC80    0.8657    0.0649  108.200   active_le10
+4            5            MIC;MIC50    2.1260    0.7086    5.668   active_le10
+5           11             IC50;MIC    2.9000    0.1740   72.500   active_le10
+6            1                  MIC    3.9650    3.9650    3.965   active_le10
+7           20            MIC;MIC50    4.2340    0.9032   15.520   active_le10
+8            1                  MIC    5.3860    5.3860    5.386   active_le10
+9           14                  MIC    7.5100    0.2403   76.900   active_le10
+10           1                  MIC    9.6100    9.6100    9.610   active_le10
+11           1                 IC50   10.0000   10.0000   10.000   active_le10
+12           3                  MIC   10.7100    1.7160   13.380 inactive_gt10
+13          68 IC50;MIC;MIC50;MIC80   13.0600    0.0500 1672.000 inactive_gt10
+14           4            MIC;MIC50   15.4900    0.9296   48.030 inactive_gt10
+15           1                 IC50   15.9000   15.9000   15.900 inactive_gt10
+16           1                  MIC   19.9700   19.9700   19.970 inactive_gt10
+17           1                  MIC   20.9600   20.9600   20.960 inactive_gt10
+18           1                  MIC   21.4600   21.4600   21.460 inactive_gt10
+19           1                  MIC   21.4600   21.4600   21.460 inactive_gt10
+20           1                  MIC   31.0000   15.0000  250.000 inactive_gt10
+21           1                  MIC   32.3000   32.3000   32.300 inactive_gt10
+22           1                  MIC   42.7500    2.5000   83.000 inactive_gt10
+23           1                  MIC   44.3400   44.3400   44.340 inactive_gt10
+24           1                  MIC   88.3200   88.3200   88.320 inactive_gt10
+25           1                 IC50  100.0000  100.0000  100.000 inactive_gt10
+26           1                  MIC  135.0000  135.0000  135.000 inactive_gt10
+27           1                  MIC  187.0000  187.0000  187.000 inactive_gt10
+28           1                  MIC  200.0000  200.0000  200.000 inactive_gt10
+29           1                  MIC  249.1000  249.1000  249.100 inactive_gt10
+30           1                  MIC  301.8000  301.8000  301.800 inactive_gt10
+31           1                  MIC  517.0000  517.0000  517.000 inactive_gt10
+32           1                  MIC  520.0000  520.0000  520.000 inactive_gt10
+33           1                  MIC  726.6000  726.6000  726.600 inactive_gt10
+34           1                  MIC 1252.0000 1252.0000 1252.000 inactive_gt10
+35           3                  MIC 1350.0000   14.1000 1350.000 inactive_gt10
+36           1                  MIC 1585.0000 1585.0000 1585.000 inactive_gt10
+37           3                  MIC 1600.0000    3.1320 1603.000 inactive_gt10
+38           1                  MIC 4969.0000 4969.0000 4969.000 inactive_gt10
+   mean_rel       fdr called    R1    R2 first_analysis_hit
+1   0.92630 0.5677000  FALSE  TRUE FALSE              FALSE
+2   0.04535 0.0001516   TRUE FALSE FALSE               TRUE
+3   1.01300 0.8672000  FALSE  TRUE FALSE              FALSE
+4   0.96990 0.6071000  FALSE  TRUE FALSE              FALSE
+5   1.03400 0.5953000  FALSE  TRUE FALSE              FALSE
+6   1.00700 0.9699000  FALSE FALSE FALSE              FALSE
+7   0.95660 0.4704000  FALSE  TRUE FALSE              FALSE
+8   0.99510 0.9369000  FALSE  TRUE FALSE              FALSE
+9   1.02700 0.6565000  FALSE  TRUE FALSE              FALSE
+10  0.98870 0.7941000  FALSE FALSE FALSE              FALSE
+11  0.32180 0.0014390   TRUE FALSE FALSE               TRUE
+12  0.92330 0.5627000  FALSE  TRUE FALSE              FALSE
+13  1.01100 0.7939000  FALSE  TRUE FALSE              FALSE
+14  0.72150 0.0029840   TRUE  TRUE FALSE              FALSE
+15  0.98000 0.6429000  FALSE FALSE FALSE              FALSE
+16  1.02200 0.7172000  FALSE  TRUE FALSE              FALSE
+17  0.98890 0.8559000  FALSE  TRUE FALSE              FALSE
+18  1.03100 0.7395000  FALSE FALSE FALSE              FALSE
+19  0.92850 0.5360000  FALSE FALSE FALSE              FALSE
+20  1.06700 0.5751000  FALSE FALSE FALSE              FALSE
+21  0.87450 0.3863000  FALSE FALSE FALSE              FALSE
+22  1.00100 0.9791000  FALSE FALSE FALSE              FALSE
+23  0.40120 0.0060790   TRUE FALSE FALSE               TRUE
+24  1.00900 0.9567000  FALSE FALSE FALSE              FALSE
+25  1.02600 0.5642000  FALSE FALSE FALSE              FALSE
+26  0.99840 0.9791000  FALSE FALSE FALSE              FALSE
+27  0.96430 0.4846000  FALSE FALSE FALSE              FALSE
+28  1.05500 0.6838000  FALSE FALSE FALSE              FALSE
+29  1.07500 0.2426000  FALSE FALSE FALSE              FALSE
+30  1.00800 0.9699000  FALSE FALSE FALSE              FALSE
+31  0.90540 0.3759000  FALSE FALSE FALSE              FALSE
+32  1.02500 0.6174000  FALSE FALSE FALSE              FALSE
+33  1.03700 0.7172000  FALSE FALSE FALSE              FALSE
+34  0.99200 0.9353000  FALSE FALSE FALSE              FALSE
+35  0.84570 0.5360000  FALSE  TRUE FALSE              FALSE
+36  0.97590 0.6668000  FALSE FALSE FALSE              FALSE
+37  0.96410 0.6028000  FALSE FALSE FALSE              FALSE
+38  0.86700 0.4143000  FALSE FALSE FALSE              FALSE
+
+== r2_external_chembl_summary ==
+                                       set  n called first_analysis_hits
+1 ChEMBL: median reported potency <= 10 uM 11      2                   2
+2  ChEMBL: median reported potency > 10 uM 27      2                   1
+  in_R1_or_R2 median_AUC_rel auroc_active_vs_inactive auroc_95ci
+1           7          0.989                    0.559  0.35-0.77
+2           6          0.992                    0.559  0.35-0.77
+
+== r2_external_reference_auroc ==
+                                          negatives n_reference n_negatives
+1                       All other library compounds          46        1466
+2 Other library compounds, known inhibitors removed          46        1459
+  auroc
+1 0.791
+2 0.793
+                                                                                                                                     removed
+1                                                                                                                                           
+2 5-fluorouracil; Benztropine mesylate; Cycloheximide; Doxorubicin hydrochloride; Methotrexate; Amethopterin (R,S); Amiodarone hydrochloride
+  auroc_unit_level_log10p
+1                   0.779
+2                   0.780
+
+== r2_F_duplicate_pairs ==
+             compound layout_1 layout_2 position_1 position_2 mean_rel_1
+1         Allopurinol       12       17      12F11      17A02  1.0007114
+2 Chicago sky blue 6B        6       19      06C06      19H08  0.7798029
+3    Cyclophosphamide       15       17      15E03      17C06  1.0074530
+4           DO 897/99        7       17      07H10      17A11  0.9973411
+5             Ebselen       10       17      10B11      17B03  1.0010234
+6          Loracarbef        8       17      08F02      17B08  1.0017960
+7          Mevastatin        8       17      08A03      17C04  0.9825158
+8            Rolipram       12       17      12E05      17B05  1.0176544
+  mean_rel_2      fdr_1       fdr_2 call_1 call_2     rel_by_run_1
+1  1.0015137 0.99227205 0.979794228  FALSE  FALSE 1.01; 1.01; 0.98
+2  0.5161139 0.09189908 0.009365138  FALSE   TRUE 0.72; 0.76; 0.86
+3  1.0048060 0.86876599 0.956895330  FALSE  FALSE 1.00; 1.00; 1.02
+4  0.9790415 0.96681088 0.717203406  FALSE  FALSE 0.98; 1.00; 1.01
+5  1.0016197 0.98517020 0.993005883  FALSE  FALSE 1.00; 0.98; 1.02
+6  1.0603640 0.98004115 0.387547467  FALSE  FALSE 0.97; 1.05; 0.99
+7  0.8918494 0.66419251 0.164501249  FALSE  FALSE 0.99; 0.99; 0.97
+8  1.0431010 0.66419251 0.642924922  FALSE  FALSE 1.01; 1.01; 1.03
+      rel_by_run_2 abs_difference same_well concordant_call
+1 1.02; 0.99; 0.99   0.0008023031     FALSE            TRUE
+2 0.59; 0.43; 0.52   0.2636889379     FALSE           FALSE
+3 1.05; 0.99; 0.97   0.0026470564     FALSE            TRUE
+4 0.94; 0.98; 1.02   0.0182996128     FALSE            TRUE
+5 1.04; 1.11; 0.86   0.0005963670     FALSE            TRUE
+6 1.10; 1.04; 1.04   0.0585679957     FALSE            TRUE
+7 0.85; 0.92; 0.91   0.0906664279     FALSE            TRUE
+8 1.13; 0.99; 1.01   0.0254466028     FALSE            TRUE
+
+== r2_F_same_drug_pairs ==
+               stem                       compound layout position  mean_rel
+1          atenolol               (S)-(-)-Atenolol      7    07F07 0.9437727
+2          atenolol               (R)-(+)-Atenolol     12    12H04 1.0063412
+3        cefsulodin         Cefsulodin sodium salt     11    11B05 1.0318400
+4        cefsulodin Cefsulodin Sodium Salt Hydrate     18    18G04 0.9152338
+5       clindamycin      Clindamycin hydrochloride      2    02F08 0.9996186
+6       clindamycin          Clindamycin Phosphate     17    17B11 0.9878044
+7       cycloserine                  D-cycloserine     14    14E07 0.9993727
+8       cycloserine            (S)-(-)-Cycloserine     14    14E10 1.0161462
+9       levobunolol (-) -Levobunolol hydrochloride     11    11E08 1.0236734
+10      levobunolol (+) -Levobunolol hydrochloride     11    11F08 1.0190491
+11 methylhydantoin5          Methylhydantoin-5-(L)     11    11F11 0.9708147
+12 methylhydantoin5          Methylhydantoin-5-(D)     11    11G05 1.0199090
+13         naproxen                       Naproxen      1    01E06 1.0039945
+14         naproxen      (R) -Naproxen sodium salt     10    10H02 0.8588729
+15      propranolol  (R)-Propranolol hydrochloride     14    14D06 1.0206939
+16      propranolol  (S)-propranolol hydrochloride     14    14E02 0.9688758
+17      tulobuterol                    Tulobuterol     15    15E11 1.0071736
+18      tulobuterol      Tulobuterol Hydrochloride     18    18C08 1.0396532
+19     methotrexate                   Methotrexate      2    02F06 0.7557403
+20     methotrexate             Amethopterin (R,S)      5    05F04 0.8427922
+         fdr  call
+1  0.6055343 FALSE
+2  0.8978637 FALSE
+3  0.6838294 FALSE
+4  0.3825690 FALSE
+5  0.9930059 FALSE
+6  0.8192371 FALSE
+7  0.9922720 FALSE
+8  0.7172034 FALSE
+9  0.7418597 FALSE
+10 0.7418597 FALSE
+11 0.6564665 FALSE
+12 0.6372109 FALSE
+13 0.9568953 FALSE
+14 0.1261371 FALSE
+15 0.6564665 FALSE
+16 0.5677372 FALSE
+17 0.9111007 FALSE
+18 0.4656589 FALSE
+19 0.0124765  TRUE
+20 0.5191948 FALSE
+
+== r2_G_windows ==
+        unit                                   compound layout position
+1  L12_12E06                         Thonzonium bromide     12    12E06
+2  L10_10F08                  Alexidine dihydrochloride     10    10F08
+3  L10_10G11                              Cycloheximide     10    10G11
+4  L07_07G02                    Ciclopirox ethanolamine      7    07G02
+5  L17_17G08                                Nitroxoline     17    17G08
+6  L05_05G09                     Dequalinium dichloride      5    05G09
+7  L18_18E07                             Chlorquinaldol     18    18E07
+8  L17_17B10                                 Thimerosal     17    17B10
+9  L09_09A07                        Oxiconazole Nitrate      9    09A07
+10 L19_19C09                               Lanoconazole     19    19C09
+11 L12_12A07                                 Clioquinol     12    12A07
+12 L06_06A10                   Amiodarone hydrochloride      6    06A10
+13 L10_10G08                                  Merbromin     10    10G08
+14 L16_16A08                   Amorolfine hydrochloride     16    16A08
+15 L06_06D09                  Doxorubicin hydrochloride      6    06D09
+16 L06_06A09                       Butoconazole nitrate      6    06A09
+17 L05_05H08                   Clomiphene citrate (Z,E)      5    05H08
+18 L18_18C03                                  Bithionol     18    18C03
+19 L15_15H11                            Hexachlorophene     15    15H11
+20 L19_19H08                        Chicago sky blue 6B     19    19H08
+21 L16_16B08                                  Tolcapone     16    16B08
+22 L03_03E03 Tiratricol, 3,3',5-triiodothyroacetic acid      3    03E03
+23 L17_17E08                        Ethacridine lactate     17    17E08
+24 L12_12F05                                Flucytosine     12    12F05
+25 L12_12B09                               Dioxybenzone     12    12B09
+26 L03_03E04                            Flufenamic acid      3    03E04
+27 L02_02F06                               Methotrexate      2    02F06
+28 L18_18A08                                Zaltoprofen     18    18A08
+29 L16_16C04                 1,8-Dihydroxyanthraquinone     16    16C04
+30 L06_06C06                        Chicago sky blue 6B      6    06C06
+31 L06_06A03                                 Haloprogin      6    06A03
+32 L14_14G06                                Verteporfin     14    14G06
+33 L18_18B05                             Fenclozic acid     18    18B05
+34 L09_09G09                      Benzethonium chloride      9    09G09
+35 L16_16G02                   Epirubicin hydrochloride     16    16G02
+36 L16_16D04                   Benidipine hydrochloride     16    16D04
+37 L19_19A04                                  Pirprofen     19    19A04
+38 L05_05H05                        Kanamycin A sulfate      5    05H05
+39 L18_18G11                      Doripenem monohydrate     18    18G11
+   mean_rel_60       fdr_60 call_60 mean_rel_100      fdr_100 call_100
+1   0.00000000 0.0001516010    TRUE   0.00000000 0.0002546848     TRUE
+2   0.01052093 0.0001516010    TRUE   0.01723436 0.0003348113     TRUE
+3   0.04535456 0.0001516010    TRUE   0.04783764 0.0007942065     TRUE
+4   0.04550317 0.0009774168    TRUE   0.05344975 0.0007942065     TRUE
+5   0.08081869 0.0001516010    TRUE   0.08248308 0.0005945244     TRUE
+6   0.10933648 0.0004465919    TRUE   0.15397823 0.0044486093     TRUE
+7   0.14807964 0.0001812386    TRUE   0.34155709 0.0487575464     TRUE
+8   0.17335335 0.0001516010    TRUE   0.11175175 0.0002546848     TRUE
+9   0.23492919 0.0018496788    TRUE   0.09512248 0.0346514838     TRUE
+10  0.23668643 0.0005175254    TRUE   0.16435638 0.0003785259     TRUE
+11  0.26722495 0.0001516010    TRUE   0.26176399 0.0007942065     TRUE
+12  0.27806294 0.0001516010    TRUE   0.33526182 0.0855503371    FALSE
+13  0.29343533 0.0137296521    TRUE   0.36121224 0.1340515695    FALSE
+14  0.29408115 0.0014394850    TRUE   0.30391813 0.0006053246     TRUE
+15  0.32183919 0.0014394850    TRUE   0.35054032 0.0151528683     TRUE
+16  0.38613211 0.0020432457    TRUE   0.30407874 0.0003785259     TRUE
+17  0.40122924 0.0060790424    TRUE   0.50279526 0.0003785259     TRUE
+18  0.45839934 0.0613344171   FALSE   0.49715031 0.3552565656    FALSE
+19  0.45851146 0.0046109890    TRUE   0.55473068 0.1340515695    FALSE
+20  0.51611393 0.0093651385    TRUE   0.47807389 0.0107313056     TRUE
+21  0.53886077 0.0020432457    TRUE   0.50606957 0.1150038737    FALSE
+22  0.64051794 0.0096879432    TRUE   0.60929000 0.1290320291    FALSE
+23  0.64726667 0.0215376503    TRUE   0.86723805 0.2523014891    FALSE
+24  0.72146815 0.0029843691    TRUE   0.84593990 0.0448213995    FALSE
+25  0.73797301 0.0783351853   FALSE   0.81243687 0.2943161613    FALSE
+26  0.74694300 0.0603515296   FALSE   0.79121304 0.2143548433    FALSE
+27  0.75574029 0.0124765016    TRUE   0.77400285 0.1340515695    FALSE
+28  0.76301860 0.0018757329    TRUE   0.77934701 0.5365058722    FALSE
+29  0.76516333 0.0304486065    TRUE   0.87168140 0.2943161613    FALSE
+30  0.77980286 0.0918990811   FALSE   0.76942493 0.0346514838     TRUE
+31  0.80656431 0.0701411020   FALSE   0.91544968 0.3552565656    FALSE
+32  0.82103817 0.0244250706   FALSE   0.90405358 0.1660996044    FALSE
+33  0.84463390 0.0650929680   FALSE   0.77535085 0.4538135674    FALSE
+34  0.85048729 0.0294739345   FALSE   0.75559529 0.4538135674    FALSE
+35  0.85821683 0.0500197951   FALSE   0.91734943 0.1695672812    FALSE
+36  0.86383151 0.0866495705   FALSE   0.92227623 0.4568389196    FALSE
+37  0.89788885 0.0994449746   FALSE   0.92194332 0.3605087078    FALSE
+38  1.05093750 0.3955147486   FALSE   1.18667440 0.0487575464    FALSE
+39  1.08243228 0.0921334198   FALSE   1.05374995 0.4538135674    FALSE
+                                             kinetic_class
+1                       growth arrest (no growth by 100 h)
+2                       growth arrest (no growth by 100 h)
+3                       growth arrest (no growth by 100 h)
+4                       growth arrest (no growth by 100 h)
+5                       growth arrest (no growth by 100 h)
+6                       growth arrest (no growth by 100 h)
+7   persistent partial inhibition (reduced yield at 100 h)
+8                       growth arrest (no growth by 100 h)
+9                       growth arrest (no growth by 100 h)
+10                      growth arrest (no growth by 100 h)
+11                      growth arrest (no growth by 100 h)
+12  persistent partial inhibition (reduced yield at 100 h)
+13  persistent partial inhibition (reduced yield at 100 h)
+14                      growth arrest (no growth by 100 h)
+15  persistent partial inhibition (reduced yield at 100 h)
+16                      growth arrest (no growth by 100 h)
+17 delayed or slower growth, full yield recovered by 100 h
+18                                                    <NA>
+19  persistent partial inhibition (reduced yield at 100 h)
+20                      growth arrest (no growth by 100 h)
+21  persistent partial inhibition (reduced yield at 100 h)
+22  persistent partial inhibition (reduced yield at 100 h)
+23 delayed or slower growth, full yield recovered by 100 h
+24 delayed or slower growth, full yield recovered by 100 h
+25                                                    <NA>
+26                                                    <NA>
+27  persistent partial inhibition (reduced yield at 100 h)
+28 delayed or slower growth, full yield recovered by 100 h
+29 delayed or slower growth, full yield recovered by 100 h
+30                                                    <NA>
+31                                                    <NA>
+32                                                    <NA>
+33                                                    <NA>
+34                                                    <NA>
+35                                                    <NA>
+36                                                    <NA>
+37                                                    <NA>
+38                                                    <NA>
+39                                                    <NA>
+
+== r2_H_actives_per_position ==
+80 rows; first 20:
+   well n_layouts n_hits n_lt08
+1   A02        19      0      1
+2   A03        19      0      0
+3   A04        19      0      0
+4   A05        19      0      0
+5   A06        19      0      0
+6   A07        19      2      2
+7   A08        19      2      3
+8   A09        19      1      1
+9   A10        19      1      1
+10  A11        19      0      0
+11  B02        19      0      0
+12  B03        19      0      1
+13  B04        19      0      0
+14  B05        19      0      0
+15  B06        19      0      0
+16  B07        19      0      0
+17  B08        19      1      2
+18  B09        19      0      1
+19  B10        19      1      1
+20  B11        19      0      0
+
+== r2_H_stress_test ==
+  k median_shift p95_shift max_shift
+1 1       0.0014    0.0081    0.0148
+2 2       0.0041    0.0157    0.0230
+3 3       0.0075    0.0255    0.0453
+4 6       0.0287    0.0715    0.1934
+5 9       0.7427    0.9087    0.9580
+
+== r2_H_wellcorrection_actives ==
+                                             analysis mock_p05_pct mock_p01_pct
+1                                             Primary       8.2237       1.9737
+2 Well correction estimated without candidate actives       8.2237       1.9737
+  mock_own_fdr05 mock_embedded_calls mock_absdev_p99 mock_sd_means
+1              0                   0           0.191        0.0513
+2              0                   0           0.191        0.0513
+  library_p05_pct calls shared_with_primary new_calls lost_calls
+1         12.0395    26                  26        NA         NA
+2         11.9737    26                  26        NA         NA
+
+== r2_I_artefact_flags_summary ==
+              feature threshold mock_flagged mock_units library_flagged
+1        early_excess    0.0900            5        304              37
+2   post_peak_decline    0.5841            4        304               6
+3 t0 absorbance (od0)    0.0500            0        304               5
+4                 any        NA            9        304              47
+  hits_flagged mock_flag_rate_pct
+1            1             1.6447
+2            2             1.3158
+3            1             0.0000
+4            3             2.9605
+
+== r2_I_artefact_flags_units ==
+1824 rows; first 20:
+        unit unit_type early_excess_max early_runs decline_max decline_runs
+1  L01_01A02  compound           0.0760          0      0.1343            0
+2  L01_01A03  compound           0.0855          0      0.0442            0
+3  L01_01A04  compound           0.0960          1      0.1493            0
+4  L01_01A05  compound           0.0920          1      0.1726            0
+5  L01_01A06  compound           0.1040          1      0.1887            0
+6  L01_01A07  compound           0.0810          0      0.1631            0
+7  L01_01A08  compound           0.0780          0      0.1661            0
+8  L01_01A09  compound           0.0780          0      0.5705            0
+9  L01_01A10  compound           0.0785          0      0.1624            0
+10 L01_01A11  compound           0.0790          0      0.3277            0
+11 L01_01B02  compound           0.0230          0      0.0699            0
+12 L01_01B03  compound           0.0130          0      0.1619            0
+13 L01_01B04  compound           0.0070          0      0.1264            0
+14 L01_01B05  compound           0.0080          0      0.2998            0
+15 L01_01B06  compound           0.0060          0      0.1974            0
+16 L01_01B07  compound           0.0055          0      0.1435            0
+17 L01_01B08  compound           0.0295          0      0.1766            0
+18 L01_01B09  compound           0.0020          0      0.1427            0
+19 L01_01B10  compound           0.0345          0      0.1380            0
+20 L01_01B11  compound           0.0795          0      0.0833            0
+   flag_early flag_decline od0_excess optical_flag any_flag
+1       FALSE        FALSE     0.0013        FALSE    FALSE
+2       FALSE        FALSE    -0.0022        FALSE    FALSE
+3        TRUE        FALSE     0.0007        FALSE     TRUE
+4        TRUE        FALSE    -0.0010        FALSE     TRUE
+5        TRUE        FALSE    -0.0003        FALSE     TRUE
+6       FALSE        FALSE     0.0017        FALSE    FALSE
+7       FALSE        FALSE     0.0002        FALSE    FALSE
+8       FALSE        FALSE    -0.0008        FALSE    FALSE
+9       FALSE        FALSE     0.0035        FALSE    FALSE
+10      FALSE        FALSE    -0.0018        FALSE    FALSE
+11      FALSE        FALSE     0.0003        FALSE    FALSE
+12      FALSE        FALSE    -0.0020        FALSE    FALSE
+13      FALSE        FALSE    -0.0018        FALSE    FALSE
+14      FALSE        FALSE    -0.0003        FALSE    FALSE
+15      FALSE        FALSE    -0.0003        FALSE    FALSE
+16      FALSE        FALSE    -0.0022        FALSE    FALSE
+17      FALSE        FALSE     0.0012        FALSE    FALSE
+18      FALSE        FALSE     0.0010        FALSE    FALSE
+19      FALSE        FALSE     0.0012        FALSE    FALSE
+20      FALSE        FALSE     0.0032        FALSE    FALSE
+                            compound layout position mean_rel    fdr  call
+1                       Azaguanine-8      1    01A02   0.9595 0.8361 FALSE
+2                          Allantoin      1    01A03   1.0418 0.8559 FALSE
+3                      Acetazolamide      1    01A04   0.9354 0.5360 FALSE
+4            Metformin hydrochloride      1    01A05   0.9776 0.7395 FALSE
+5                Atracurium besylate      1    01A06   1.1119 0.4303 FALSE
+6              Isoflupredone acetate      1    01A07   1.0279 0.7172 FALSE
+7  Amiloride hydrochloride dihydrate      1    01A08   0.9518 0.6565 FALSE
+8            Amprolium hydrochloride      1    01A09   1.0806 0.3759 FALSE
+9                Hydrochlorothiazide      1    01A10   0.9973 0.9699 FALSE
+10                    Sulfaguanidine      1    01A11   0.9516 0.5837 FALSE
+11                         Meticrane      1    01B02   0.9592 0.5415 FALSE
+12                       Benzonatate      1    01B03   0.9355 0.5518 FALSE
+13                Hydroflumethiazide      1    01B04   0.9922 0.9087 FALSE
+14       Sulfacetamide sodic hydrate      1    01B05   0.9858 0.8795 FALSE
+15          Heptaminol hydrochloride      1    01B06   1.0038 0.9336 FALSE
+16                     Sulfathiazole      1    01B07   0.9097 0.3715 FALSE
+17                          Levodopa      1    01B08   0.9350 0.5326 FALSE
+18                       Idoxuridine      1    01B09   1.0439 0.6416 FALSE
+19                         Captopril      1    01B10   1.0389 0.7614 FALSE
+20                         Minoxidil      1    01B11   1.0916 0.5398 FALSE
+   position_dependent
+1               FALSE
+2               FALSE
+3               FALSE
+4               FALSE
+5               FALSE
+6               FALSE
+7               FALSE
+8               FALSE
+9               FALSE
+10              FALSE
+11              FALSE
+12              FALSE
+13              FALSE
+14              FALSE
+15              FALSE
+16              FALSE
+17              FALSE
+18              FALSE
+19              FALSE
+20              FALSE
+
+== r2_I_zaltoprofen_row ==
+  run_id  tt  zalto row_median plate_median
+1 L18_r1  60 0.8770     1.6480       0.7490
+2 L18_r1 100 0.8310     1.9730       0.9185
+3 L18_r2  60 1.7869     1.8575       0.8404
+4 L18_r2 100 2.0709     2.1176       1.0740
+5 L18_r3  60 1.1170     1.2790       1.4160
+6 L18_r3 100 0.8470     1.1970       1.3805
+7 L18_r4  60 1.8730     1.8940       0.9640
+8 L18_r4 100 2.0420     2.1280       0.9880

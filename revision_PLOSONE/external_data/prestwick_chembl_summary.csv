@@ -1,0 +1,1514 @@
+compound,chembl_parent,n_records,n_documents,median_uM,min_uM,max_uM,types,class
+(+) -Levobunolol hydrochloride,,0,0,,,,,no_data
+(+)-Isoproterenol (+)-bitartrate salt,,0,0,,,,,no_data
+"(+,-)-Octopamine hydrochloride",,0,0,,,,,no_data
+"(+,-)-Synephrine",,0,0,,,,,no_data
+(-) -Levobunolol hydrochloride,,0,0,,,,,no_data
+(-)-Emtricitabine,,0,0,,,,,no_data
+(-)-Eseroline fumarate salt,,0,0,,,,,no_data
+(-)-Isoproterenol hydrochloride,,0,0,,,,,no_data
+(-)-MK 801 hydrogen maleate,,0,0,,,,,no_data
+(R) -Naproxen sodium salt,,0,0,,,,,no_data
+(R)-(+)-Atenolol,,0,0,,,,,no_data
+(R)-Duloxetine hydrochloride,,0,0,,,,,no_data
+(R)-Propranolol hydrochloride,,0,0,,,,,no_data
+(R)-Tamsulosin hydrochloride,,0,0,,,,,no_data
+(S)-(-)-Atenolol,,0,0,,,,,no_data
+(S)-(-)-Cycloserine,,0,0,,,,,no_data
+(S)-propranolol hydrochloride,,0,0,,,,,no_data
+"1,8-Dihydroxyanthraquinone",,0,0,,,,,no_data
+2-Aminobenzenesulfonamide,,0,0,,,,,no_data
+3-alpha-Hydroxy-5-beta-androstan-17-one,,0,0,,,,,no_data
+4-aminosalicylic acid,,0,0,,,,,no_data
+5-fluorouracil,CHEMBL185,1,1,9.6095,9.6095,9.6095,MIC,active_le10
+6-Furfurylaminopurine,,0,0,,,,,no_data
+Abacavir Sulfate,,0,0,,,,,no_data
+Abemaciclib,,0,0,,,,,no_data
+Acamprosate calcium,,0,0,,,,,no_data
+Acarbose,,0,0,,,,,no_data
+Acebutolol hydrochloride,,0,0,,,,,no_data
+Aceclidine Hydrochloride,,0,0,,,,,no_data
+Aceclofenac,,0,0,,,,,no_data
+Acedoben,,0,0,,,,,no_data
+Acefylline,,0,0,,,,,no_data
+Acemetacin,,0,0,,,,,no_data
+Acenocoumarol,,0,0,,,,,no_data
+Acetaminophen,,0,0,,,,,no_data
+Acetaminosalol,,0,0,,,,,no_data
+Acetanilide,,0,0,,,,,no_data
+Acetazolamide,,0,0,,,,,no_data
+Acetohexamide,,0,0,,,,,no_data
+Acetopromazine maleate salt,,0,0,,,,,no_data
+Acetyl spiramycin,,0,0,,,,,no_data
+Acetyl-L-glutamine,,0,0,,,,,no_data
+Acetylcysteine,,0,0,,,,,no_data
+Acetylsalicylic acid,,0,0,,,,,no_data
+Acetylsalicylsalicylic acid,,0,0,,,,,no_data
+Acipimox,,0,0,,,,,no_data
+Acitretin,,0,0,,,,,no_data
+Actarit,,0,0,,,,,no_data
+Acyclovir,,0,0,,,,,no_data
+Adamantamine fumarate,,0,0,,,,,no_data
+Adapalene,,0,0,,,,,no_data
+Adenosine 5'-monophosphate monohydrate,,0,0,,,,,no_data
+Adiphenine hydrochloride,,0,0,,,,,no_data
+Adrenosterone,,0,0,,,,,no_data
+Albendazole,,0,0,,,,,no_data
+Alclofenac,,0,0,,,,,no_data
+Alclometasone dipropionate,,0,0,,,,,no_data
+Alcuronium chloride,,0,0,,,,,no_data
+Alendronate sodium,,0,0,,,,,no_data
+Alexidine dihydrochloride,,0,0,,,,,no_data
+Alfacalcidol,,0,0,,,,,no_data
+Alfadolone acetate,,0,0,,,,,no_data
+Alfaxalone,,0,0,,,,,no_data
+Alfuzosin hydrochloride,,0,0,,,,,no_data
+Algestone acetophenide,,0,0,,,,,no_data
+Alizapride hydrochloride,,0,0,,,,,no_data
+Allantoin,,0,0,,,,,no_data
+Allopurinol,,0,0,,,,,no_data
+Allylestrenol,,0,0,,,,,no_data
+Alosetron hydrochloride,,0,0,,,,,no_data
+Alprenolol hydrochloride,,0,0,,,,,no_data
+Alprostadil,,0,0,,,,,no_data
+Althiazide,,0,0,,,,,no_data
+Altrenogest,,0,0,,,,,no_data
+Altretamine,,0,0,,,,,no_data
+Alverine citrate salt,,0,0,,,,,no_data
+Ambrisentan,,0,0,,,,,no_data
+Ambroxol hydrochloride,,0,0,,,,,no_data
+Amcinonide,,0,0,,,,,no_data
+"Amethopterin (R,S)",,0,0,,,,,no_data
+Amezinium metilsulfate,,0,0,,,,,no_data
+Amfepramone hydrochloride,,0,0,,,,,no_data
+Amidopyrine,,0,0,,,,,no_data
+Amifostine,,0,0,,,,,no_data
+Amikacin hydrate,,0,0,,,,,no_data
+Amiloride hydrochloride dihydrate,,0,0,,,,,no_data
+Aminacrine,,0,0,,,,,no_data
+Aminocaproic acid,,0,0,,,,,no_data
+Aminohippuric acid,,0,0,,,,,no_data
+Aminophylline,,0,0,,,,,no_data
+"Aminopurine, 6-benzyl",,0,0,,,,,no_data
+Amiodarone hydrochloride,,0,0,,,,,no_data
+Amiprilose hydrochloride,,0,0,,,,,no_data
+Amisulpride,,0,0,,,,,no_data
+Amitryptiline hydrochloride,,0,0,,,,,no_data
+Amlexanox,,0,0,,,,,no_data
+Amlodipine,,0,0,,,,,no_data
+Amodiaquin dihydrochloride dihydrate,,0,0,,,,,no_data
+Amorolfine hydrochloride,,0,0,,,,,no_data
+Amoxapine,,0,0,,,,,no_data
+Amoxicillin,,0,0,,,,,no_data
+Amphotericin B,CHEMBL267345,55,48,0.8657,0.0649,108.2146,IC50;MIC;MIC50;MIC80,active_le10
+Ampicillin sodium salt,CHEMBL174,1,1,21.4648,21.4648,21.4648,MIC,inactive_gt10
+Ampicillin trihydrate,CHEMBL174,1,1,21.4648,21.4648,21.4648,MIC,inactive_gt10
+Ampiroxicam,,0,0,,,,,no_data
+Amprolium hydrochloride,,0,0,,,,,no_data
+Ampyrone,,0,0,,,,,no_data
+Amrinone,,0,0,,,,,no_data
+Amyleine hydrochloride,,0,0,,,,,no_data
+Anagrelide,,0,0,,,,,no_data
+Anastrozole,,0,0,,,,,no_data
+Ancitabine hydrochloride,,0,0,,,,,no_data
+Androsterone,,0,0,,,,,no_data
+Anethole-trithione,,0,0,,,,,no_data
+Angiotensin II (Human) Trifluoroacetic acid salt,,0,0,,,,,no_data
+Aniracetam,,0,0,,,,,no_data
+Anisindione,,0,0,,,,,no_data
+Anisotropine Methylbromide,,0,0,,,,,no_data
+Antazoline hydrochloride,,0,0,,,,,no_data
+Anthralin,,0,0,,,,,no_data
+Antimycin A,,0,0,,,,,no_data
+Antipyrine,,0,0,,,,,no_data
+"Antipyrine, 4-hydroxy",,0,0,,,,,no_data
+Apramycin,,0,0,,,,,no_data
+Aprepitant,,0,0,,,,,no_data
+Arbutin,,0,0,,,,,no_data
+Argatroban,,0,0,,,,,no_data
+Aripiprazole,,0,0,,,,,no_data
+Arotinolol hydrochloride,,0,0,,,,,no_data
+Artemisinin,,0,0,,,,,no_data
+Artenimol,,0,0,,,,,no_data
+Artesunate,,0,0,,,,,no_data
+Articaine hydrochloride,,0,0,,,,,no_data
+Ascorbic acid,,0,0,,,,,no_data
+Asenapine maleate,,0,0,,,,,no_data
+Astemizole,,0,0,,,,,no_data
+Atorvastatin,,0,0,,,,,no_data
+Atovaquone,,0,0,,,,,no_data
+Atracurium besylate,,0,0,,,,,no_data
+Atropine sulfate monohydrate,,0,0,,,,,no_data
+Auranofin,,0,0,,,,,no_data
+Avanafil,,0,0,,,,,no_data
+Avermectin B1,,0,0,,,,,no_data
+Avobenzone,,0,0,,,,,no_data
+Azacyclonol,,0,0,,,,,no_data
+Azacytidine-5,,0,0,,,,,no_data
+Azaguanine-8,,0,0,,,,,no_data
+Azaperone,,0,0,,,,,no_data
+Azapropazone,,0,0,,,,,no_data
+Azaribine,,0,0,,,,,no_data
+Azasetron hydrochloride,,0,0,,,,,no_data
+Azatadine maleate,,0,0,,,,,no_data
+Azathioprine,,0,0,,,,,no_data
+Azelastine hydrochloride,,0,0,,,,,no_data
+Azithromycin,,0,0,,,,,no_data
+Azlocillin sodium salt,,0,0,,,,,no_data
+Aztreonam,,0,0,,,,,no_data
+Bacampicillin hydrochloride,,0,0,,,,,no_data
+Bacitracin,,0,0,,,,,no_data
+"Baclofen (R,S)",,0,0,,,,,no_data
+Balsalazide Sodium,,0,0,,,,,no_data
+Bambuterol hydrochloride,,0,0,,,,,no_data
+Barnidipine Hydrochloride,,0,0,,,,,no_data
+Beclamide,,0,0,,,,,no_data
+Beclomethasone dipropionate,,0,0,,,,,no_data
+Befunolol,,0,0,,,,,no_data
+Bemegride,,0,0,,,,,no_data
+Benactyzine hydrochloride,,0,0,,,,,no_data
+Benazepril hydrochloride,,0,0,,,,,no_data
+Bendazac,,0,0,,,,,no_data
+Bendroflumethiazide,,0,0,,,,,no_data
+Benfluorex,,0,0,,,,,no_data
+Benfotiamine,,0,0,,,,,no_data
+Benidipine hydrochloride,,0,0,,,,,no_data
+Benoxinate hydrochloride,,0,0,,,,,no_data
+Benperidol,,0,0,,,,,no_data
+Benserazide hydrochloride,,0,0,,,,,no_data
+Benzamil hydrochloride,,0,0,,,,,no_data
+Benzarone,,0,0,,,,,no_data
+Benzathine benzylpenicillin,,0,0,,,,,no_data
+Benzbromarone,,0,0,,,,,no_data
+Benzethonium chloride,,0,0,,,,,no_data
+Benziodarone,,0,0,,,,,no_data
+Benzocaine,,0,0,,,,,no_data
+Benzonatate,,0,0,,,,,no_data
+Benzoxiquine,,0,0,,,,,no_data
+Benzthiazide,,0,0,,,,,no_data
+Benztropine mesylate,CHEMBL1201203,1,1,3.9649,3.9649,3.9649,MIC,active_le10
+Benzydamine hydrochloride,,0,0,,,,,no_data
+Benzylhydrochlorothiazide,,0,0,,,,,no_data
+Benzylpenicillin sodium,CHEMBL29,0,0,,,,,no_data
+Bephenium hydroxynaphthoate,,0,0,,,,,no_data
+Bepridil hydrochloride,,0,0,,,,,no_data
+Bergenin,,0,0,,,,,no_data
+Besifloxacin hydrochloride,,0,0,,,,,no_data
+Beta-Escin,,0,0,,,,,no_data
+Betahistine mesylate,,0,0,,,,,no_data
+Betamethasone,,0,0,,,,,no_data
+Betamipron,,0,0,,,,,no_data
+Betaxolol hydrochloride,,0,0,,,,,no_data
+Betazole hydrochloride,,0,0,,,,,no_data
+Bethanechol chloride,,0,0,,,,,no_data
+Bezafibrate,,0,0,,,,,no_data
+Bicalutamide,,0,0,,,,,no_data
+Bifonazole,CHEMBL277535,1,1,19.9742,19.9742,19.9742,MIC,inactive_gt10
+Biotin,,0,0,,,,,no_data
+Biperiden hydrochloride,,0,0,,,,,no_data
+Bisacodyl,,0,0,,,,,no_data
+Bisbentiamine,,0,0,,,,,no_data
+Bisoprolol fumarate,,0,0,,,,,no_data
+Bithionol,,0,0,,,,,no_data
+Bosentan,,0,0,,,,,no_data
+Bosutinib,,0,0,,,,,no_data
+Bretylium tosylate,,0,0,,,,,no_data
+Brimonidine L-Tartrate,,0,0,,,,,no_data
+Brinzolamide,,0,0,,,,,no_data
+Brivudine,,0,0,,,,,no_data
+Bromfenac,,0,0,,,,,no_data
+Bromhexine hydrochloride,,0,0,,,,,no_data
+Bromocryptine mesylate,,0,0,,,,,no_data
+Bromopride,,0,0,,,,,no_data
+Bromperidol,,0,0,,,,,no_data
+Brompheniramine maleate,,0,0,,,,,no_data
+Broxyquinoline,,0,0,,,,,no_data
+Bucetin,,0,0,,,,,no_data
+Bucladesine sodium salt,,0,0,,,,,no_data
+Budesonide,,0,0,,,,,no_data
+Budralazine,,0,0,,,,,no_data
+Bufexamac,,0,0,,,,,no_data
+Buflomedil hydrochloride,,0,0,,,,,no_data
+Buformin,,0,0,,,,,no_data
+Bumetanide,,0,0,,,,,no_data
+Bunazosin hydrochloride,,0,0,,,,,no_data
+Bupivacaine hydrochloride,,0,0,,,,,no_data
+Bupropion hydrochloride,,0,0,,,,,no_data
+Buspirone hydrochloride,,0,0,,,,,no_data
+Busulfan,,0,0,,,,,no_data
+Butacaine,,0,0,,,,,no_data
+Butalbital,,0,0,,,,,no_data
+Butamben,,0,0,,,,,no_data
+Butenafine Hydrochloride,,0,0,,,,,no_data
+Butoconazole nitrate,,0,0,,,,,no_data
+Butylparaben,,0,0,,,,,no_data
+Butylscopolammonium (n-) bromide,,0,0,,,,,no_data
+Caffeine,,0,0,,,,,no_data
+Calcipotriene,,0,0,,,,,no_data
+Camostat mesylate,,0,0,,,,,no_data
+"Camptothecine (S,+)",CHEMBL65,0,0,,,,,no_data
+Camylofine chlorhydrate,,0,0,,,,,no_data
+Candesartan,,0,0,,,,,no_data
+Canrenoic acid potassium salt,,0,0,,,,,no_data
+Canrenone,,0,0,,,,,no_data
+Captopril,,0,0,,,,,no_data
+Carazolol,,0,0,,,,,no_data
+Carbachol,,0,0,,,,,no_data
+Carbadox,,0,0,,,,,no_data
+Carbamazepine,,0,0,,,,,no_data
+Carbarsone,,0,0,,,,,no_data
+Carbazochrome,,0,0,,,,,no_data
+Carbazochrome sodium sulfonate,,0,0,,,,,no_data
+Carbenicillin disodium salt,,0,0,,,,,no_data
+Carbenoxolone disodium salt,,0,0,,,,,no_data
+Carbetapentane citrate,,0,0,,,,,no_data
+Carbidopa,,0,0,,,,,no_data
+Carbimazole,,0,0,,,,,no_data
+Carbinoxamine maleate salt,,0,0,,,,,no_data
+Carisoprodol,,0,0,,,,,no_data
+Carmofur,,0,0,,,,,no_data
+Carprofen,,0,0,,,,,no_data
+Carteolol hydrochloride,,0,0,,,,,no_data
+Carvedilol,,0,0,,,,,no_data
+Catharanthine,,0,0,,,,,no_data
+Cefaclor hydrate,,0,0,,,,,no_data
+Cefadroxil,,0,0,,,,,no_data
+Cefamandole sodium salt,,0,0,,,,,no_data
+Cefazolin sodium salt,,0,0,,,,,no_data
+Cefcapene pivoxil hydrochloride monohydrate,,0,0,,,,,no_data
+Cefdinir,,0,0,,,,,no_data
+Cefepime hydrochloride,,0,0,,,,,no_data
+Cefixime,CHEMBL1541,0,0,,,,,no_data
+Cefmetazole sodium salt,,0,0,,,,,no_data
+Cefoperazone dihydrate,,0,0,,,,,no_data
+Ceforanide,,0,0,,,,,no_data
+Cefotaxime sodium salt,,0,0,,,,,no_data
+Cefotetan,,0,0,,,,,no_data
+Cefotiam hydrochloride,,0,0,,,,,no_data
+Cefoxitin sodium salt,,0,0,,,,,no_data
+Cefozopran hydrochloride,,0,0,,,,,no_data
+Cefpiramide,,0,0,,,,,no_data
+Cefpirome sulfate,,0,0,,,,,no_data
+Cefpodoxime proxetil,,0,0,,,,,no_data
+Cefprozil,,0,0,,,,,no_data
+Cefsulodin Sodium Salt Hydrate,,0,0,,,,,no_data
+Cefsulodin sodium salt,,0,0,,,,,no_data
+Ceftazidime pentahydrate,CHEMBL44354,0,0,,,,,no_data
+Ceftezole,,0,0,,,,,no_data
+Ceftibuten,,0,0,,,,,no_data
+Cefuroxime axetil,,0,0,,,,,no_data
+Cefuroxime sodium salt,,0,0,,,,,no_data
+Celecoxib,,0,0,,,,,no_data
+Celiprolol hydrochloride,,0,0,,,,,no_data
+Cephalexin monohydrate,,0,0,,,,,no_data
+"Cephalosporanic acid, 7-amino",,0,0,,,,,no_data
+Cephalothin sodium salt,,0,0,,,,,no_data
+Cepharanthine,,0,0,,,,,no_data
+Cephradine monohydrate,,0,0,,,,,no_data
+Cetirizine dihydrochloride,,0,0,,,,,no_data
+Chenodiol,,0,0,,,,,no_data
+Chicago sky blue 6B,,0,0,,,,,no_data
+Chloramine-T hydrate,,0,0,,,,,no_data
+Chloramphenicol,CHEMBL130,1,1,1584.5016,1584.5016,1584.5016,MIC,inactive_gt10
+Chlorcyclizine hydrochloride,,0,0,,,,,no_data
+Chlorhexidine,,0,0,,,,,no_data
+Chlormadinone acetate,,0,0,,,,,no_data
+Chlormezanone,,0,0,,,,,no_data
+Chlormidazole,,0,0,,,,,no_data
+Chloropyramine hydrochloride,,0,0,,,,,no_data
+Chloroquine diphosphate,CHEMBL76,1,1,520.0,520.0,520.0,MIC,inactive_gt10
+Chlorothiazide,,0,0,,,,,no_data
+Chlorotrianisene,,0,0,,,,,no_data
+Chloroxine,,0,0,,,,,no_data
+Chlorpheniramine maleate,,0,0,,,,,no_data
+Chlorphensin carbamate,,0,0,,,,,no_data
+Chlorpromazine Sulfoxide,,0,0,,,,,no_data
+Chlorpromazine hydrochloride,CHEMBL71,3,1,31.0,15.0,250.0,MIC,inactive_gt10
+Chlorpropamide,,0,0,,,,,no_data
+Chlorprothixene hydrochloride,,0,0,,,,,no_data
+Chlorquinaldol,,0,0,,,,,no_data
+Chlortetracycline hydrochloride,,0,0,,,,,no_data
+Chlorthalidone,,0,0,,,,,no_data
+Chlorzoxazone,,0,0,,,,,no_data
+Cholecalciferol,,0,0,,,,,no_data
+Chromocarb,,0,0,,,,,no_data
+Cianidanol,,0,0,,,,,no_data
+Ciclesonide,,0,0,,,,,no_data
+Ciclopirox ethanolamine,,0,0,,,,,no_data
+Cilnidipine,,0,0,,,,,no_data
+Cilostazol,,0,0,,,,,no_data
+Cimetidine,,0,0,,,,,no_data
+Cinacalcet hydrochloride,,0,0,,,,,no_data
+Cinepazide maleate,,0,0,,,,,no_data
+Cinnarizine,,0,0,,,,,no_data
+Cinoxacin,,0,0,,,,,no_data
+Ciprofibrate,,0,0,,,,,no_data
+Ciprofloxacin hydrochloride monohydrate,CHEMBL8,1,1,301.7957,301.7957,301.7957,MIC,inactive_gt10
+Cisapride,,0,0,,,,,no_data
+Cisatracurium besylate,,0,0,,,,,no_data
+Citalopram Hydrobromide,,0,0,,,,,no_data
+Cladribine,,0,0,,,,,no_data
+Clarithromycin,,0,0,,,,,no_data
+Clavulanate potassium salt,,0,0,,,,,no_data
+Clebopride maleate,,0,0,,,,,no_data
+Clemastine fumarate,,0,0,,,,,no_data
+Clemizole hydrochloride,,0,0,,,,,no_data
+Clenbuterol hydrochloride,,0,0,,,,,no_data
+Clevidipine,,0,0,,,,,no_data
+Clidinium bromide,,0,0,,,,,no_data
+Climbazole,,0,0,,,,,no_data
+Clinafloxacin,,0,0,,,,,no_data
+Clindamycin Phosphate,,0,0,,,,,no_data
+Clindamycin hydrochloride,,0,0,,,,,no_data
+Clioquinol,,0,0,,,,,no_data
+Clobetasol propionate,,0,0,,,,,no_data
+Clobutinol hydrochloride,,0,0,,,,,no_data
+Clocortolone pivalate,,0,0,,,,,no_data
+Clodronate disodium,,0,0,,,,,no_data
+Clofazimine,,0,0,,,,,no_data
+Clofibrate,,0,0,,,,,no_data
+Clofibric acid,,0,0,,,,,no_data
+Clofilium tosylate,,0,0,,,,,no_data
+Clofoctol,,0,0,,,,,no_data
+"Clomiphene citrate (Z,E)",CHEMBL2355051,1,1,44.3383,44.3383,44.3383,MIC,inactive_gt10
+Clomipramine hydrochloride,,0,0,,,,,no_data
+Clonidine hydrochloride,,0,0,,,,,no_data
+Clonixin Lysinate,,0,0,,,,,no_data
+Clopamide,,0,0,,,,,no_data
+Cloperastine hydrochloride,,0,0,,,,,no_data
+Clopidogrel,,0,0,,,,,no_data
+Clopidol,,0,0,,,,,no_data
+Clorgyline hydrochloride,,0,0,,,,,no_data
+Clorsulon,,0,0,,,,,no_data
+Closantel,,0,0,,,,,no_data
+Clotrimazole,CHEMBL104,11,11,2.8998,0.174,72.4953,IC50;MIC,active_le10
+Cloxacillin sodium salt,,0,0,,,,,no_data
+Clozapine,,0,0,,,,,no_data
+Colchicine,CHEMBL107,1,1,1251.7525,1251.7525,1251.7525,MIC,inactive_gt10
+Colistin sulfate,,0,0,,,,,no_data
+Corticosterone,,0,0,,,,,no_data
+Cortisol acetate,,0,0,,,,,no_data
+Cortisone,,0,0,,,,,no_data
+Cresopirine,,0,0,,,,,no_data
+Crisaborole,,0,0,,,,,no_data
+Cromolyn disodium salt,,0,0,,,,,no_data
+Crotamiton,,0,0,,,,,no_data
+Cyanocobalamin,,0,0,,,,,no_data
+Cyclandelate,,0,0,,,,,no_data
+Cyclizine hydrochloride,,0,0,,,,,no_data
+Cyclobenzaprine hydrochloride,,0,0,,,,,no_data
+Cyclofenil,,0,0,,,,,no_data
+Cycloheximide,CHEMBL123292,10,6,0.4512,0.032,7.1086,IC50;MIC,active_le10
+Cyclopenthiazide,,0,0,,,,,no_data
+Cyclopentolate hydrochloride,,0,0,,,,,no_data
+Cyclophosphamide,,0,0,,,,,no_data
+Cyclosporin A,,0,0,,,,,no_data
+Cycotiamine,,0,0,,,,,no_data
+Cypermethrin,,0,0,,,,,no_data
+Cyproheptadine hydrochloride,,0,0,,,,,no_data
+Cyproterone acetate,,0,0,,,,,no_data
+Cyromazine,,0,0,,,,,no_data
+Cytarabine,,0,0,,,,,no_data
+"D,L-Penicillamine",,0,0,,,,,no_data
+D-Pantethine,,0,0,,,,,no_data
+D-cycloserine,,0,0,,,,,no_data
+D-phenylalanine,,0,0,,,,,no_data
+DO 897/99,,0,0,,,,,no_data
+Dacarbazine,,0,0,,,,,no_data
+Dalfampridine,,0,0,,,,,no_data
+Danazol,,0,0,,,,,no_data
+Dantrolene sodium salt,,0,0,,,,,no_data
+Dapsone,,0,0,,,,,no_data
+Darifenacin hydrobromide,,0,0,,,,,no_data
+Darunavir,,0,0,,,,,no_data
+Daunorubicin hydrochloride,,0,0,,,,,no_data
+Debrisoquin sulfate,,0,0,,,,,no_data
+Decamethonium bromide,,0,0,,,,,no_data
+Deferiprone,,0,0,,,,,no_data
+Deferoxamine mesylate,,0,0,,,,,no_data
+Deflazacort,,0,0,,,,,no_data
+Dehydrocholic acid,,0,0,,,,,no_data
+Dehydroisoandosterone 3-acetate,,0,0,,,,,no_data
+Delapril Hydrochloride,,0,0,,,,,no_data
+Delavirdine,,0,0,,,,,no_data
+Demecarium bromide,,0,0,,,,,no_data
+Demeclocycline hydrochloride,,0,0,,,,,no_data
+Denatonium benzoate,,0,0,,,,,no_data
+Deoxycorticosterone,,0,0,,,,,no_data
+Deptropine citrate,,0,0,,,,,no_data
+Dequalinium dichloride,,0,0,,,,,no_data
+Desipramine hydrochloride,,0,0,,,,,no_data
+Desloratadine,,0,0,,,,,no_data
+Desonide,,0,0,,,,,no_data
+Dexamethasone acetate,,0,0,,,,,no_data
+Dexfenfluramine hydrochloride,,0,0,,,,,no_data
+Dextromethorphan hydrobromide monohydrate,,0,0,,,,,no_data
+Diacerein,,0,0,,,,,no_data
+Diatrizoic acid dihydrate,,0,0,,,,,no_data
+Diazoxide,,0,0,,,,,no_data
+Dibenzepine hydrochloride,,0,0,,,,,no_data
+Dibucaine,,0,0,,,,,no_data
+Dichlorisone acetate,,0,0,,,,,no_data
+Dichlorophen,,0,0,,,,,no_data
+Dichlorphenamide,,0,0,,,,,no_data
+Diclazuril,,0,0,,,,,no_data
+Diclofenac sodium,,0,0,,,,,no_data
+Dicloxacillin sodium salt hydrate,,0,0,,,,,no_data
+Dicumarol,,0,0,,,,,no_data
+Dicyclomine hydrochloride,,0,0,,,,,no_data
+Didanosine,,0,0,,,,,no_data
+Dienestrol,,0,0,,,,,no_data
+Diethylcarbamazine citrate,,0,0,,,,,no_data
+Diethylstilbestrol,,0,0,,,,,no_data
+Diflorasone Diacetate,,0,0,,,,,no_data
+Diflunisal,,0,0,,,,,no_data
+Digitoxigenin,,0,0,,,,,no_data
+Digoxigenin,,0,0,,,,,no_data
+Digoxin,,0,0,,,,,no_data
+Dihydroergotamine tartrate,,0,0,,,,,no_data
+Dihydrostreptomycin sulfate,,0,0,,,,,no_data
+Dilazep dihydrochloride,,0,0,,,,,no_data
+Dilevalol,,0,0,,,,,no_data
+Diloxanide furoate,,0,0,,,,,no_data
+Diltiazem hydrochloride,,0,0,,,,,no_data
+Dimaprit dihydrochloride,,0,0,,,,,no_data
+Dimenhydrinate,,0,0,,,,,no_data
+Dimethadione,,0,0,,,,,no_data
+Dimethisoquin hydrochloride,,0,0,,,,,no_data
+Dimetridazole,,0,0,,,,,no_data
+Dinoprost trometamol,,0,0,,,,,no_data
+Diosmin,,0,0,,,,,no_data
+Dioxybenzone,,0,0,,,,,no_data
+Diperodon hydrochloride,,0,0,,,,,no_data
+Diphemanil methylsulfate,,0,0,,,,,no_data
+Diphenhydramine hydrochloride,,0,0,,,,,no_data
+Diphenidol hydrochloride,,0,0,,,,,no_data
+Diphenylpyraline hydrochloride,,0,0,,,,,no_data
+Dipivefrin hydrochloride,,0,0,,,,,no_data
+Diprophylline,,0,0,,,,,no_data
+Dipyridamole,,0,0,,,,,no_data
+Dipyrone,,0,0,,,,,no_data
+Dirithromycin,,0,0,,,,,no_data
+Disopyramide,,0,0,,,,,no_data
+Disulfiram,,0,0,,,,,no_data
+Dizocilpine maleate,,0,0,,,,,no_data
+Dobutamine hydrochloride,,0,0,,,,,no_data
+Docetaxel,,0,0,,,,,no_data
+Dofetilide,,0,0,,,,,no_data
+Dolasetron mesilate,,0,0,,,,,no_data
+Domperidone,,0,0,,,,,no_data
+Donepezil hydrochloride,,0,0,,,,,no_data
+Dopamine hydrochloride,,0,0,,,,,no_data
+Doripenem monohydrate,,0,0,,,,,no_data
+Dorzolamide hydrochloride,,0,0,,,,,no_data
+Dosulepin hydrochloride,,0,0,,,,,no_data
+Doxapram hydrochloride,,0,0,,,,,no_data
+Doxazosin mesylate,,0,0,,,,,no_data
+Doxepin hydrochloride,,0,0,,,,,no_data
+Doxofylline,,0,0,,,,,no_data
+Doxorubicin hydrochloride,CHEMBL53463,1,1,10.0,10.0,10.0,IC50,active_le10
+Doxycycline hydrochloride,,0,0,,,,,no_data
+Doxylamine succinate,,0,0,,,,,no_data
+Drofenine hydrochloride,,0,0,,,,,no_data
+Droperidol,,0,0,,,,,no_data
+"Dropropizine (R,S)",,0,0,,,,,no_data
+Dyclonine hydrochloride,,0,0,,,,,no_data
+Dydrogesterone,,0,0,,,,,no_data
+Ebastine,,0,0,,,,,no_data
+Ebrotidine,,0,0,,,,,no_data
+Ebselen,,0,0,,,,,no_data
+Eburnamonine (-),,0,0,,,,,no_data
+Ecabet sodium,,0,0,,,,,no_data
+Econazole nitrate,CHEMBL808,1,1,20.9594,20.9594,20.9594,MIC,inactive_gt10
+Edaravone,,0,0,,,,,no_data
+Edrophonium chloride,,0,0,,,,,no_data
+Efaroxan hydrochloride,,0,0,,,,,no_data
+Efavirenz,,0,0,,,,,no_data
+Eletriptan,,0,0,,,,,no_data
+Emedastine,,0,0,,,,,no_data
+Empagliflozin,,0,0,,,,,no_data
+Enalapril maleate,,0,0,,,,,no_data
+Enalaprilat dihydrate,,0,0,,,,,no_data
+Enilconazole,,0,0,,,,,no_data
+Enocitabine,,0,0,,,,,no_data
+Enoxacin,,0,0,,,,,no_data
+Enrofloxacin,,0,0,,,,,no_data
+Entacapone,,0,0,,,,,no_data
+Entecavir,,0,0,,,,,no_data
+Epalrestat,,0,0,,,,,no_data
+Eperisone Hydrochloride,,0,0,,,,,no_data
+Epiandrosterone,,0,0,,,,,no_data
+Epirizole,,0,0,,,,,no_data
+Epirubicin hydrochloride,,0,0,,,,,no_data
+Eprobemide,,0,0,,,,,no_data
+Equilin,,0,0,,,,,no_data
+Erdosteine,,0,0,,,,,no_data
+Erlotinib,,0,0,,,,,no_data
+Erythromycin,,0,0,,,,,no_data
+Escitalopram oxalate,,0,0,,,,,no_data
+Eserine hemisulfate salt,,0,0,,,,,no_data
+Esmolol hydrochloride,,0,0,,,,,no_data
+Estradiol Valerate,,0,0,,,,,no_data
+Estradiol-17 beta,,0,0,,,,,no_data
+Estramustine,,0,0,,,,,no_data
+Estriol,,0,0,,,,,no_data
+Estrone,,0,0,,,,,no_data
+Estropipate,,0,0,,,,,no_data
+Etanidazole,,0,0,,,,,no_data
+Ethacridine lactate,,0,0,,,,,no_data
+Ethacrynic acid,,0,0,,,,,no_data
+Ethambutol dihydrochloride,,0,0,,,,,no_data
+Ethamivan,,0,0,,,,,no_data
+Ethamsylate,,0,0,,,,,no_data
+Ethaverine hydrochloride,,0,0,,,,,no_data
+Ethenzamide,,0,0,,,,,no_data
+Ethinylestradiol,,0,0,,,,,no_data
+Ethionamide,,0,0,,,,,no_data
+Ethisterone,,0,0,,,,,no_data
+Ethopropazine hydrochloride,,0,0,,,,,no_data
+Ethosuximide,,0,0,,,,,no_data
+Ethotoin,,0,0,,,,,no_data
+Ethoxyquin,,0,0,,,,,no_data
+Ethoxzolamide,,0,0,,,,,no_data
+Ethynodiol diacetate,,0,0,,,,,no_data
+Ethynylestradiol 3-methyl ether,,0,0,,,,,no_data
+Etifenin,,0,0,,,,,no_data
+Etilefrine hydrochloride,,0,0,,,,,no_data
+Etiroxate hydrochloride,,0,0,,,,,no_data
+Etodolac,,0,0,,,,,no_data
+Etofenamate,,0,0,,,,,no_data
+Etofylline,,0,0,,,,,no_data
+Etomidate,,0,0,,,,,no_data
+Etoposide,,0,0,,,,,no_data
+Etoricoxib,,0,0,,,,,no_data
+Etravirine,,0,0,,,,,no_data
+Etretinate,,0,0,,,,,no_data
+Eucatropine hydrochloride,,0,0,,,,,no_data
+Exalamide,,0,0,,,,,no_data
+Exemestane,,0,0,,,,,no_data
+Exifone,,0,0,,,,,no_data
+Ezetimibe,,0,0,,,,,no_data
+Famciclovir,,0,0,,,,,no_data
+Famotidine,,0,0,,,,,no_data
+Famprofazone,,0,0,,,,,no_data
+Fasudil Hydrochloride,,0,0,,,,,no_data
+Felbamate,,0,0,,,,,no_data
+Felbinac,,0,0,,,,,no_data
+Felodipine,,0,0,,,,,no_data
+Fenbendazole,,0,0,,,,,no_data
+Fenbufen,,0,0,,,,,no_data
+Fenclofenac,,0,0,,,,,no_data
+Fenclozic acid,,0,0,,,,,no_data
+Fendiline hydrochloride,,0,0,,,,,no_data
+Fenipentol,,0,0,,,,,no_data
+Fenofibrate,,0,0,,,,,no_data
+Fenoldopam,,0,0,,,,,no_data
+Fenoprofen calcium salt dihydrate,,0,0,,,,,no_data
+Fenoterol hydrobromide,,0,0,,,,,no_data
+Fenspiride hydrochloride,,0,0,,,,,no_data
+Fentiazac,,0,0,,,,,no_data
+Feprazone,,0,0,,,,,no_data
+Fexofenadine hydrochloride,,0,0,,,,,no_data
+Finasteride,,0,0,,,,,no_data
+Fipexide hydrochloride,,0,0,,,,,no_data
+Fipronil,,0,0,,,,,no_data
+Flavoxate hydrochloride,,0,0,,,,,no_data
+Flecainide acetate,,0,0,,,,,no_data
+Fleroxacin,,0,0,,,,,no_data
+Flopropione,,0,0,,,,,no_data
+Florfenicol,,0,0,,,,,no_data
+Flosequinan,,0,0,,,,,no_data
+Floxuridine,,0,0,,,,,no_data
+Flubendazol,,0,0,,,,,no_data
+Flucloxacillin sodium,,0,0,,,,,no_data
+Fluconazole,CHEMBL106,77,68,13.0599,0.05,1671.673,IC50;MIC;MIC50;MIC80,inactive_gt10
+Flucytosine,CHEMBL1463,5,4,15.4931,0.9296,48.0285,MIC;MIC50,inactive_gt10
+Fludarabine,,0,0,,,,,no_data
+Fludrocortisone acetate,,0,0,,,,,no_data
+Flufenamic acid,,0,0,,,,,no_data
+Flumequine,,0,0,,,,,no_data
+Flumethasone,,0,0,,,,,no_data
+Flumethasone pivalate,,0,0,,,,,no_data
+Flunarizine dihydrochloride,,0,0,,,,,no_data
+Flunisolide,,0,0,,,,,no_data
+Flunixin meglumine,,0,0,,,,,no_data
+Fluocinolone acetonide,,0,0,,,,,no_data
+Fluocinonide,,0,0,,,,,no_data
+Fluorometholone,,0,0,,,,,no_data
+Fluoxetine hydrochloride,,0,0,,,,,no_data
+Flupentixol dihydrochloride cis-(Z),,0,0,,,,,no_data
+Fluphenazine dihydrochloride,,0,0,,,,,no_data
+Flupirtine,,0,0,,,,,no_data
+Flurandrenolide,,0,0,,,,,no_data
+Flurbiprofen,,0,0,,,,,no_data
+Flurbiprofen axetil,,0,0,,,,,no_data
+Fluspirilen,,0,0,,,,,no_data
+Flutamide,,0,0,,,,,no_data
+Fluticasone propionate,,0,0,,,,,no_data
+Fluvastatin sodium salt,,0,0,,,,,no_data
+Fluvoxamine maleate,,0,0,,,,,no_data
+Folic acid,,0,0,,,,,no_data
+Folinic acid calcium salt,,0,0,,,,,no_data
+Fomepizole,,0,0,,,,,no_data
+Formestane,,0,0,,,,,no_data
+Formoterol fumarate,,0,0,,,,,no_data
+Fosfosal,,0,0,,,,,no_data
+Fosinopril,,0,0,,,,,no_data
+Frovatriptan succinate,,0,0,,,,,no_data
+Fudosteine,,0,0,,,,,no_data
+Fulvestrant,,0,0,,,,,no_data
+Furaltadone hydrochloride,,0,0,,,,,no_data
+Furazolidone,,0,0,,,,,no_data
+Furosemide,,0,0,,,,,no_data
+Fursultiamine Hydrochloride,,0,0,,,,,no_data
+Fusidic acid sodium salt,,0,0,,,,,no_data
+GBR 12909 dihydrochloride,,0,0,,,,,no_data
+Gabapentin,,0,0,,,,,no_data
+Gabazine bromide,,0,0,,,,,no_data
+Gabexate mesilate,,0,0,,,,,no_data
+Galanthamine hydrobromide,,0,0,,,,,no_data
+Gallamine triethiodide,,0,0,,,,,no_data
+Ganciclovir,,0,0,,,,,no_data
+Gatifloxacin,,0,0,,,,,no_data
+Gefitinib,,0,0,,,,,no_data
+Gemcitabine,,0,0,,,,,no_data
+Gemfibrozil,,0,0,,,,,no_data
+Gentamicine sulfate,,0,0,,,,,no_data
+Gestodene,,0,0,,,,,no_data
+Gestrinone,,0,0,,,,,no_data
+Glafenine hydrochloride,,0,0,,,,,no_data
+Glibenclamide,,0,0,,,,,no_data
+Gliclazide,,0,0,,,,,no_data
+Glimepiride,,0,0,,,,,no_data
+Glipizide,,0,0,,,,,no_data
+Gliquidone,,0,0,,,,,no_data
+Glutathione,,0,0,,,,,no_data
+"Glutethimide, para-amino",,0,0,,,,,no_data
+Glycopyrrolate,,0,0,,,,,no_data
+Gramicidin,,0,0,,,,,no_data
+Granisetron,,0,0,,,,,no_data
+Grepafloxacin,,0,0,,,,,no_data
+Griseofulvin,CHEMBL562,1,1,5.3859,5.3859,5.3859,MIC,active_le10
+Guaiacol,,0,0,,,,,no_data
+Guaifenesin,,0,0,,,,,no_data
+Guanabenz acetate,,0,0,,,,,no_data
+Guanadrel sulfate,,0,0,,,,,no_data
+Guanethidine sulfate,,0,0,,,,,no_data
+Guanfacine hydrochloride,,0,0,,,,,no_data
+Halcinonide,,0,0,,,,,no_data
+Halofantrine hydrochloride,,0,0,,,,,no_data
+Haloperidol,,0,0,,,,,no_data
+Haloprogin,,0,0,,,,,no_data
+Hemicholinium bromide,,0,0,,,,,no_data
+Heptaminol hydrochloride,,0,0,,,,,no_data
+Hesperidin,,0,0,,,,,no_data
+Hexachlorophene,,0,0,,,,,no_data
+Hexamethonium dibromide dihydrate,,0,0,,,,,no_data
+Hexestrol,,0,0,,,,,no_data
+Hexetidine,,0,0,,,,,no_data
+Hexylcaine hydrochloride,,0,0,,,,,no_data
+Hippuric acid,,0,0,,,,,no_data
+Histamine dihydrochloride,,0,0,,,,,no_data
+"Homatropine hydrobromide (R,S)",,0,0,,,,,no_data
+Homochlorcyclizine dihydrochloride,,0,0,,,,,no_data
+Homosalate,,0,0,,,,,no_data
+Homoveratrylamine,,0,0,,,,,no_data
+Hopantenate calcium,,0,0,,,,,no_data
+Hycanthone,,0,0,,,,,no_data
+Hydralazine hydrochloride,,0,0,,,,,no_data
+Hydrochlorothiazide,,0,0,,,,,no_data
+Hydrocortisone base,,0,0,,,,,no_data
+Hydroflumethiazide,,0,0,,,,,no_data
+Hydroxychloroquine sulfate,,0,0,,,,,no_data
+"Hydroxytacrine maleate (R,S)",,0,0,,,,,no_data
+Hydroxyzine dihydrochloride,,0,0,,,,,no_data
+Hymecromone,CHEMBL12208,1,1,726.5709,726.5709,726.5709,MIC,inactive_gt10
+Hyoscyamine (L),,0,0,,,,,no_data
+Ibandronate sodium,,0,0,,,,,no_data
+Ibudilast,,0,0,,,,,no_data
+Ibufenac,,0,0,,,,,no_data
+Ibuprofen Piconol,,0,0,,,,,no_data
+Ibutilide fumarate,,0,0,,,,,no_data
+Idazoxan hydrochloride,,0,0,,,,,no_data
+Idebenone,,0,0,,,,,no_data
+Idoxuridine,,0,0,,,,,no_data
+Ifenprodil tartrate,,0,0,,,,,no_data
+Ifosfamide,,0,0,,,,,no_data
+Imatinib,,0,0,,,,,no_data
+Imidapril hydrochloride,,0,0,,,,,no_data
+Imidurea,,0,0,,,,,no_data
+Imipenem,,0,0,,,,,no_data
+Imipramine hydrochloride,,0,0,,,,,no_data
+Imiquimod,,0,0,,,,,no_data
+Indapamide,,0,0,,,,,no_data
+Indatraline hydrochloride,,0,0,,,,,no_data
+Indinavir sulfate,,0,0,,,,,no_data
+Indometacin farnesil,,0,0,,,,,no_data
+Indomethacin,,0,0,,,,,no_data
+Indoprofen,,0,0,,,,,no_data
+Inosine,,0,0,,,,,no_data
+Iobenguane sulfate,,0,0,,,,,no_data
+Iocetamic acid,,0,0,,,,,no_data
+Iodipamide,,0,0,,,,,no_data
+Iodixanol,,0,0,,,,,no_data
+Iohexol,,0,0,,,,,no_data
+Iopamidol,,0,0,,,,,no_data
+Iopanoic acid,,0,0,,,,,no_data
+Iopromide,,0,0,,,,,no_data
+Ioversol,,0,0,,,,,no_data
+Ioxaglic acid,,0,0,,,,,no_data
+Ipriflavone,,0,0,,,,,no_data
+Iproniazide phosphate,,0,0,,,,,no_data
+Ipsapirone,,0,0,,,,,no_data
+Irbesartan,,0,0,,,,,no_data
+Irinotecan hydrochloride trihydrate,,0,0,,,,,no_data
+Irsogladine maleate,,0,0,,,,,no_data
+Isaxonine,,0,0,,,,,no_data
+Isocarboxazid,,0,0,,,,,no_data
+Isoconazole,,0,0,,,,,no_data
+Isoetharine mesylate salt,,0,0,,,,,no_data
+Isoflupredone acetate,,0,0,,,,,no_data
+Isometheptene mucate,,0,0,,,,,no_data
+Isoniazid,,0,0,,,,,no_data
+Isopropamide iodide,,0,0,,,,,no_data
+Isopyrin hydrochloride,,0,0,,,,,no_data
+Isosorbide dinitrate,,0,0,,,,,no_data
+Isosorbide mononitrate,,0,0,,,,,no_data
+Isotretinoin,,0,0,,,,,no_data
+Isoxicam,,0,0,,,,,no_data
+Isoxsuprine hydrochloride,,0,0,,,,,no_data
+Isradipine,,0,0,,,,,no_data
+Itopride,,0,0,,,,,no_data
+Itraconazole,CHEMBL64391,6,5,2.1257,0.7086,5.6685,MIC;MIC50,active_le10
+Ivabradine hydrochloride,,0,0,,,,,no_data
+Ivermectin,,0,0,,,,,no_data
+Josamycin,,0,0,,,,,no_data
+Kanamycin A sulfate,,0,0,,,,,no_data
+Kanamycin B,CHEMBL176,1,1,517.0417,517.0417,517.0417,MIC,inactive_gt10
+Ketanserin tartrate hydrate,,0,0,,,,,no_data
+Ketoconazole,CHEMBL157101,20,20,4.2338,0.9032,15.5239,MIC;MIC50,active_le10
+Ketoprofen,,0,0,,,,,no_data
+Ketorolac tromethamine,,0,0,,,,,no_data
+Ketotifen fumarate,,0,0,,,,,no_data
+Khellin,,0,0,,,,,no_data
+L(-)-vesamicol hydrochloride,,0,0,,,,,no_data
+L-Tryptophan,,0,0,,,,,no_data
+Labetalol hydrochloride,,0,0,,,,,no_data
+Lacidipine,,0,0,,,,,no_data
+Lamivudine,,0,0,,,,,no_data
+Lamotrigine,,0,0,,,,,no_data
+Lanatoside C,,0,0,,,,,no_data
+Lanoconazole,,0,0,,,,,no_data
+Lansoprazole,,0,0,,,,,no_data
+Lapatinib,,0,0,,,,,no_data
+Latanoprost,,0,0,,,,,no_data
+Leflunomide,,0,0,,,,,no_data
+Letrozole,,0,0,,,,,no_data
+Levalbuterol hydrochloride,,0,0,,,,,no_data
+Levamisole hydrochloride,,0,0,,,,,no_data
+Levetiracetam,,0,0,,,,,no_data
+Levocabastine hydrochloride,,0,0,,,,,no_data
+Levocarnitine,,0,0,,,,,no_data
+Levodopa,,0,0,,,,,no_data
+Levonordefrin,,0,0,,,,,no_data
+Levopropoxyphene napsylate,,0,0,,,,,no_data
+Lidocaine hydrochloride,,0,0,,,,,no_data
+Lidoflazine,,0,0,,,,,no_data
+Lincomycin hydrochloride,,0,0,,,,,no_data
+Linezolid,,0,0,,,,,no_data
+Liothyronine,,0,0,,,,,no_data
+Liranaftate,,0,0,,,,,no_data
+Lisinopril,,0,0,,,,,no_data
+Lithocholic acid,,0,0,,,,,no_data
+Lobenzarit disodium,,0,0,,,,,no_data
+Lodoxamide,,0,0,,,,,no_data
+Lofepramine,,0,0,,,,,no_data
+Lofexidine,,0,0,,,,,no_data
+Lomefloxacin hydrochloride,,0,0,,,,,no_data
+Lomerizine hydrochloride,,0,0,,,,,no_data
+Lomitapide,,0,0,,,,,no_data
+Loperamide hydrochloride,,0,0,,,,,no_data
+Loracarbef,,0,0,,,,,no_data
+Loratadine,,0,0,,,,,no_data
+Lorglumide sodium salt,,0,0,,,,,no_data
+Losartan,,0,0,,,,,no_data
+Loteprednol etabonate,,0,0,,,,,no_data
+Lovastatin,,0,0,,,,,no_data
+Loxapine succinate,,0,0,,,,,no_data
+Loxoprofen,,0,0,,,,,no_data
+Lumiracoxib,,0,0,,,,,no_data
+Luteolin,,0,0,,,,,no_data
+Lymecycline,,0,0,,,,,no_data
+Lynestrenol,,0,0,,,,,no_data
+Mafenide hydrochloride,,0,0,,,,,no_data
+Malotilate,,0,0,,,,,no_data
+Manidipine Dihydrochloride,,0,0,,,,,no_data
+Maprotiline hydrochloride,,0,0,,,,,no_data
+Mebanazine,,0,0,,,,,no_data
+Mebendazole,,0,0,,,,,no_data
+Mebeverine hydrochloride,,0,0,,,,,no_data
+"Mebhydroline 1,5-naphtalenedisulfonate",,0,0,,,,,no_data
+Mecamylamine hydrochloride,,0,0,,,,,no_data
+Meclocycline sulfosalicylate,,0,0,,,,,no_data
+Meclofenamic acid sodium salt monohydrate,,0,0,,,,,no_data
+Meclofenoxate hydrochloride,,0,0,,,,,no_data
+Meclozine dihydrochloride,,0,0,,,,,no_data
+Medrysone,,0,0,,,,,no_data
+Mefenamic acid,,0,0,,,,,no_data
+Mefexamide hydrochloride,,0,0,,,,,no_data
+Mefloquine hydrochloride,,0,0,,,,,no_data
+Megestrol acetate,,0,0,,,,,no_data
+Meglumine,,0,0,,,,,no_data
+Melatonin,,0,0,,,,,no_data
+Melengestrol acetate,,0,0,,,,,no_data
+Meloxicam,,0,0,,,,,no_data
+Memantine Hydrochloride,,0,0,,,,,no_data
+Mepenzolate bromide,,0,0,,,,,no_data
+Mephenesin,,0,0,,,,,no_data
+Mephentermine hemisulfate,,0,0,,,,,no_data
+Mephenytoin,,0,0,,,,,no_data
+Mepivacaine hydrochloride,,0,0,,,,,no_data
+Meprylcaine hydrochloride,,0,0,,,,,no_data
+Meptazinol hydrochloride,,0,0,,,,,no_data
+Merbromin,,0,0,,,,,no_data
+Mercaptopurine,,0,0,,,,,no_data
+Meropenem,,0,0,,,,,no_data
+Mesalamine,,0,0,,,,,no_data
+Mesna,,0,0,,,,,no_data
+Mesoridazine besylate,,0,0,,,,,no_data
+Metacetamol,,0,0,,,,,no_data
+"Metaproterenol sulfate, orciprenaline sulfate",,0,0,,,,,no_data
+Metaraminol bitartrate,,0,0,,,,,no_data
+Metergoline,,0,0,,,,,no_data
+Metformin hydrochloride,,0,0,,,,,no_data
+Methacholine chloride,,0,0,,,,,no_data
+Methacycline hydrochloride,,0,0,,,,,no_data
+Methandrostenolone,,0,0,,,,,no_data
+Methantheline bromide,,0,0,,,,,no_data
+Methapyrilene hydrochloride,,0,0,,,,,no_data
+Methazolamide,,0,0,,,,,no_data
+Methenamine,,0,0,,,,,no_data
+Methiazole,,0,0,,,,,no_data
+Methicillin sodium,,0,0,,,,,no_data
+Methimazole,,0,0,,,,,no_data
+Methiothepin maleate,,0,0,,,,,no_data
+Methocarbamol,,0,0,,,,,no_data
+Methotrexate,,0,0,,,,,no_data
+Methotrimeprazine maleat salt,,0,0,,,,,no_data
+Methoxamine hydrochloride,,0,0,,,,,no_data
+Methyl benzethonium chloride,,0,0,,,,,no_data
+Methylatropine nitrate,,0,0,,,,,no_data
+"Methyldopa (L,-)",,0,0,,,,,no_data
+Methyldopate hydrochloride,,0,0,,,,,no_data
+Methylene blue,,0,0,,,,,no_data
+Methylergometrine maleate,,0,0,,,,,no_data
+Methylhydantoin-5-(D),,0,0,,,,,no_data
+Methylhydantoin-5-(L),,0,0,,,,,no_data
+"Methylprednisolone, 6-alpha",,0,0,,,,,no_data
+Meticrane,,0,0,,,,,no_data
+Metixene hydrochloride,,0,0,,,,,no_data
+Metoclopramide monohydrochloride,,0,0,,,,,no_data
+Metolazone,,0,0,,,,,no_data
+"Metoprolol-(+,-) (+)-tartrate salt",,0,0,,,,,no_data
+Metrizamide,,0,0,,,,,no_data
+Metronidazole,CHEMBL137,1,1,186.9596,186.9596,186.9596,MIC,inactive_gt10
+Metyrapone,,0,0,,,,,no_data
+"Mevalonic-D, L acid lactone",,0,0,,,,,no_data
+Mevastatin,,0,0,,,,,no_data
+Mexenone,,0,0,,,,,no_data
+Mexiletine hydrochloride,,0,0,,,,,no_data
+Mianserine hydrochloride,,0,0,,,,,no_data
+Mibefradil hydrochloride,,0,0,,,,,no_data
+Miconazole,CHEMBL91,18,14,7.5097,0.2403,76.899,MIC,active_le10
+Midecamycin,,0,0,,,,,no_data
+Midodrine hydrochloride,,0,0,,,,,no_data
+Mifepristone,,0,0,,,,,no_data
+Miglitol,,0,0,,,,,no_data
+Milnacipran hydrochloride,,0,0,,,,,no_data
+Milrinone,,0,0,,,,,no_data
+Minaprine dihydrochloride,,0,0,,,,,no_data
+Minocycline hydrochloride,,0,0,,,,,no_data
+Minoxidil,,0,0,,,,,no_data
+Mirabegron,,0,0,,,,,no_data
+Mirtazapine,,0,0,,,,,no_data
+Misoprostol,,0,0,,,,,no_data
+Mitomycin C,,0,0,,,,,no_data
+Mitotane,,0,0,,,,,no_data
+Mitoxantrone dihydrochloride,,0,0,,,,,no_data
+Mizolastine,,0,0,,,,,no_data
+Mizoribine,,0,0,,,,,no_data
+Moclobemide,,0,0,,,,,no_data
+Modafinil,,0,0,,,,,no_data
+Mofezolac,,0,0,,,,,no_data
+Moguisteine,,0,0,,,,,no_data
+Molindone hydrochloride,,0,0,,,,,no_data
+Molsidomine,,0,0,,,,,no_data
+Mometasone furoate,,0,0,,,,,no_data
+Monensin sodium salt,,0,0,,,,,no_data
+Monobenzone,,0,0,,,,,no_data
+Montelukast,,0,0,,,,,no_data
+Morantel tartrate,,0,0,,,,,no_data
+Moricizine hydrochloride,,0,0,,,,,no_data
+Moroxidine hydrochloride,,0,0,,,,,no_data
+Mosapride,,0,0,,,,,no_data
+Moxalactam disodium salt,,0,0,,,,,no_data
+Moxifloxacin,CHEMBL32,1,1,249.1032,249.1032,249.1032,MIC,inactive_gt10
+Moxisylyte hydrochoride,,0,0,,,,,no_data
+Moxonidine,,0,0,,,,,no_data
+Mupirocin,,0,0,,,,,no_data
+N-Acetyl-DL-homocysteine Thiolactone,,0,0,,,,,no_data
+N-Acetyl-L-leucine,,0,0,,,,,no_data
+N6-methyladenosine,,0,0,,,,,no_data
+NA,,0,0,,,,,no_data
+Nabumetone,,0,0,,,,,no_data
+Nadide,,0,0,,,,,no_data
+Nadifloxacin,,0,0,,,,,no_data
+Nadolol,,0,0,,,,,no_data
+Nafamostat Mesylate,,0,0,,,,,no_data
+Nafcillin sodium salt monohydrate,,0,0,,,,,no_data
+Nafronyl oxalate,,0,0,,,,,no_data
+Naftifine hydrochloride,,0,0,,,,,no_data
+Naftopidil dihydrochloride,,0,0,,,,,no_data
+Nalbuphine hydrochloride,,0,0,,,,,no_data
+Nalidixic acid sodium salt,,0,0,,,,,no_data
+Nalmefene hydrochloride,,0,0,,,,,no_data
+Naloxone hydrochloride,,0,0,,,,,no_data
+Naltrexone hydrochloride dihydrate,,0,0,,,,,no_data
+Nandrolone,,0,0,,,,,no_data
+Naphazoline hydrochloride,,0,0,,,,,no_data
+Naproxen,,0,0,,,,,no_data
+Nateglinide,,0,0,,,,,no_data
+Nedocromil sodium,,0,0,,,,,no_data
+Nefazodone hydrochloride,,0,0,,,,,no_data
+Nefiracetam,,0,0,,,,,no_data
+Nefopam hydrochloride,,0,0,,,,,no_data
+Nelarabine,,0,0,,,,,no_data
+Nelfinavir mesylate,,0,0,,,,,no_data
+Neomycin sulfate,,0,0,,,,,no_data
+Neostigmine bromide,,0,0,,,,,no_data
+Nepafenac,,0,0,,,,,no_data
+Netilmicin sulfate,,0,0,,,,,no_data
+Nevirapine,,0,0,,,,,no_data
+Niacin,,0,0,,,,,no_data
+Nialamide,,0,0,,,,,no_data
+Nicardipine hydrochloride,,0,0,,,,,no_data
+Nicergoline,,0,0,,,,,no_data
+Niclosamide,,0,0,,,,,no_data
+Nicorandil,,0,0,,,,,no_data
+Nicotinamide,,0,0,,,,,no_data
+Nifedipine,,0,0,,,,,no_data
+Nifekalant,,0,0,,,,,no_data
+Nifenazone,,0,0,,,,,no_data
+Niflumic acid,,0,0,,,,,no_data
+Nifuroxazide,,0,0,,,,,no_data
+Nifurtimox,,0,0,,,,,no_data
+Nikethamide,,0,0,,,,,no_data
+Nilotinib,,0,0,,,,,no_data
+Nilutamide,,0,0,,,,,no_data
+Nilvadipine,,0,0,,,,,no_data
+Nimesulide,,0,0,,,,,no_data
+Nimodipine,,0,0,,,,,no_data
+Niridazole,,0,0,,,,,no_data
+Nisoldipine,,0,0,,,,,no_data
+Nisoxetine hydrochloride,,0,0,,,,,no_data
+Nitazoxanide,,0,0,,,,,no_data
+Nitrendipine,,0,0,,,,,no_data
+Nitrocaramiphen hydrochloride,,0,0,,,,,no_data
+Nitrofural,,0,0,,,,,no_data
+Nitrofurantoin,,0,0,,,,,no_data
+Nitroxoline,,0,0,,,,,no_data
+Nizatidine,,0,0,,,,,no_data
+Nocodazole,,0,0,,,,,no_data
+Nomegestrol acetate,,0,0,,,,,no_data
+Nomifensine maleate,,0,0,,,,,no_data
+Norcyclobenzaprine,,0,0,,,,,no_data
+Norethindrone,,0,0,,,,,no_data
+Norethynodrel,,0,0,,,,,no_data
+Norfloxacin,CHEMBL9,3,3,1600.0,3.1315,1603.3068,MIC,inactive_gt10
+Norgestimate,,0,0,,,,,no_data
+Norgestrel-(-)-D,,0,0,,,,,no_data
+Nortriptyline hydrochloride,,0,0,,,,,no_data
+Novobiocin sodium salt,,0,0,,,,,no_data
+Nylidrin,,0,0,,,,,no_data
+Nystatine,CHEMBL5465559,3,3,1350.0,14.1,1350.0,MIC,inactive_gt10
+Ofloxacin,CHEMBL33,1,1,134.9965,134.9965,134.9965,MIC,inactive_gt10
+Olanzapine,,0,0,,,,,no_data
+Olmesartan,,0,0,,,,,no_data
+Olopatadine hydrochloride,,0,0,,,,,no_data
+Omeprazole,,0,0,,,,,no_data
+Ondansetron Hydrochloride,,0,0,,,,,no_data
+Opipramol dihydrochloride,,0,0,,,,,no_data
+Ornidazole,,0,0,,,,,no_data
+Orotic acid,,0,0,,,,,no_data
+Orphenadrine hydrochloride,,0,0,,,,,no_data
+Oseltamivir phosphate,,0,0,,,,,no_data
+Oxacillin sodium,CHEMBL819,0,0,,,,,no_data
+Oxalamine citrate salt,,0,0,,,,,no_data
+Oxandrolone,,0,0,,,,,no_data
+Oxantel pamoate,,0,0,,,,,no_data
+Oxaprozin,,0,0,,,,,no_data
+Oxcarbazepine,,0,0,,,,,no_data
+Oxeladin citrate,,0,0,,,,,no_data
+Oxethazaine,,0,0,,,,,no_data
+Oxfendazol,,0,0,,,,,no_data
+Oxibendazol,,0,0,,,,,no_data
+Oxiconazole Nitrate,,0,0,,,,,no_data
+Oxiglutatione,,0,0,,,,,no_data
+Oxiracetam,,0,0,,,,,no_data
+Oxolinic acid,,0,0,,,,,no_data
+Oxprenolol hydrochloride,,0,0,,,,,no_data
+Oxybenzone,,0,0,,,,,no_data
+Oxybutynin chloride,,0,0,,,,,no_data
+Oxymetazoline hydrochloride,,0,0,,,,,no_data
+Oxymetholone,,0,0,,,,,no_data
+Oxyphenbutazone,,0,0,,,,,no_data
+Oxyphenisatin,,0,0,,,,,no_data
+Oxytetracycline dihydrate,,0,0,,,,,no_data
+Ozagrel hydrochloride,,0,0,,,,,no_data
+Paclitaxel,CHEMBL428647,2,1,100.0,100.0,100.0,IC50,inactive_gt10
+Palonosetron hydrochloride,,0,0,,,,,no_data
+Pancuronium bromide,,0,0,,,,,no_data
+Panthenol (D),,0,0,,,,,no_data
+Pantoprazole sodium,,0,0,,,,,no_data
+Papaverine hydrochloride,,0,0,,,,,no_data
+Parbendazole,,0,0,,,,,no_data
+Pargyline hydrochloride,,0,0,,,,,no_data
+Paromomycin sulfate,,0,0,,,,,no_data
+Paroxetine Hydrochloride,,0,0,,,,,no_data
+Paroxypropione,,0,0,,,,,no_data
+Parthenolide,,0,0,,,,,no_data
+Pefloxacine,,0,0,,,,,no_data
+Pemetrexed disodium,,0,0,,,,,no_data
+Pemirolast potassium,,0,0,,,,,no_data
+Pempidine tartrate,,0,0,,,,,no_data
+Penbutolol sulfate,,0,0,,,,,no_data
+Penciclovir,,0,0,,,,,no_data
+Pentamidine isethionate,,0,0,,,,,no_data
+Pentetic acid,,0,0,,,,,no_data
+Pentobarbital,,0,0,,,,,no_data
+Pentolinium bitartrate,,0,0,,,,,no_data
+Pentoxifylline,,0,0,,,,,no_data
+Pentylenetetrazole,,0,0,,,,,no_data
+Pepstatin A,,0,0,,,,,no_data
+Pergolide mesylate,,0,0,,,,,no_data
+Perhexiline maleate,CHEMBL75880,1,1,15.9,15.9,15.9,IC50,inactive_gt10
+Perindopril,,0,0,,,,,no_data
+Perospirone,,0,0,,,,,no_data
+Perphenazine,,0,0,,,,,no_data
+Phenacetin,,0,0,,,,,no_data
+Phenazopyridine hydrochloride,,0,0,,,,,no_data
+Phenelzine sulfate,,0,0,,,,,no_data
+Phenethicillin potassium salt,,0,0,,,,,no_data
+Phenformin hydrochloride,,0,0,,,,,no_data
+Phenindione,,0,0,,,,,no_data
+Pheniramine maleate,,0,0,,,,,no_data
+Phenolphthalein,,0,0,,,,,no_data
+Phenothiazine,,0,0,,,,,no_data
+Phenothrin,,0,0,,,,,no_data
+Phenoxybenzamine hydrochloride,,0,0,,,,,no_data
+Phenoxypropazine dihydrochloride,,0,0,,,,,no_data
+Phenprobamate,,0,0,,,,,no_data
+Phensuximide,,0,0,,,,,no_data
+Phentermine hydrochloride,,0,0,,,,,no_data
+Phentolamine hydrochloride,,0,0,,,,,no_data
+Phenyl salicylate,,0,0,,,,,no_data
+Phenylbutazone,,0,0,,,,,no_data
+Phenylpropanolamine hydrochloride,,0,0,,,,,no_data
+Phthalylsulfacetamide,,0,0,,,,,no_data
+Phthalylsulfathiazole,,0,0,,,,,no_data
+Picotamide monohydrate,,0,0,,,,,no_data
+Picrotoxinin,,0,0,,,,,no_data
+Pidotimod,,0,0,,,,,no_data
+Pilocarpine nitrate,CHEMBL550,1,1,200.0,200.0,200.0,MIC,inactive_gt10
+Pilsicainide Hydrochloride,,0,0,,,,,no_data
+Pimethixene maleate,,0,0,,,,,no_data
+Pimozide,,0,0,,,,,no_data
+Pinacidil,,0,0,,,,,no_data
+Pinaverium bromide,,0,0,,,,,no_data
+Pindolol,,0,0,,,,,no_data
+Pioglitazone,,0,0,,,,,no_data
+Pipemidic acid,,0,0,,,,,no_data
+Pipenzolate bromide,,0,0,,,,,no_data
+Piperacetazine,,0,0,,,,,no_data
+Piperacillin sodium salt,,0,0,,,,,no_data
+Piperidolate hydrochloride,,0,0,,,,,no_data
+Piperonyl butoxide,,0,0,,,,,no_data
+Piracetam,,0,0,,,,,no_data
+Pirenperone,,0,0,,,,,no_data
+Pirenzepine dihydrochloride,,0,0,,,,,no_data
+Piretanide,,0,0,,,,,no_data
+Pirfenidone,,0,0,,,,,no_data
+Piribedil hydrochloride,,0,0,,,,,no_data
+Pirlindole mesylate,,0,0,,,,,no_data
+Piromidic acid,,0,0,,,,,no_data
+Piroxicam,,0,0,,,,,no_data
+Pirprofen,,0,0,,,,,no_data
+Pivampicillin,,0,0,,,,,no_data
+Pivmecillinam hydrochloride,,0,0,,,,,no_data
+Pizotifen malate,,0,0,,,,,no_data
+Podophyllotoxin,,0,0,,,,,no_data
+Practolol,,0,0,,,,,no_data
+Pralidoxime chloride,,0,0,,,,,no_data
+Pramipexole dihydrochloride,,0,0,,,,,no_data
+Pramoxine hydrochloride,,0,0,,,,,no_data
+Pranlukast,,0,0,,,,,no_data
+Pranoprofen,,0,0,,,,,no_data
+Prasterone,,0,0,,,,,no_data
+Prasugrel,,0,0,,,,,no_data
+Pravastatin,,0,0,,,,,no_data
+Praziquantel,,0,0,,,,,no_data
+Prazosin hydrochloride,,0,0,,,,,no_data
+Prednicarbate,,0,0,,,,,no_data
+Prednisolone,,0,0,,,,,no_data
+Prednisone,,0,0,,,,,no_data
+Pregabalin,,0,0,,,,,no_data
+Pregnenolone,,0,0,,,,,no_data
+Prenylamine lactate,,0,0,,,,,no_data
+Pridinol methanesulfonate salt,,0,0,,,,,no_data
+Prifinium Bromide,,0,0,,,,,no_data
+Prilocaine hydrochloride,,0,0,,,,,no_data
+Primaquine diphosphate,,0,0,,,,,no_data
+Primidone,,0,0,,,,,no_data
+Proadifen hydrochloride,,0,0,,,,,no_data
+Probenecid,,0,0,,,,,no_data
+Probucol,,0,0,,,,,no_data
+Procainamide hydrochloride,,0,0,,,,,no_data
+Procaine hydrochloride,,0,0,,,,,no_data
+Procarbazine hydrochloride,,0,0,,,,,no_data
+Procaterol hydrochloride,,0,0,,,,,no_data
+Prochlorperazine dimaleate,,0,0,,,,,no_data
+Procyclidine hydrochloride,,0,0,,,,,no_data
+Proflavine hemisulfate,,0,0,,,,,no_data
+Progesterone,,0,0,,,,,no_data
+Proglumide,,0,0,,,,,no_data
+Proguanil hydrochloride,,0,0,,,,,no_data
+Promazine hydrochloride,,0,0,,,,,no_data
+Promethazine hydrochloride,,0,0,,,,,no_data
+Pronethalol hydrochloride,,0,0,,,,,no_data
+Propafenone hydrochloride,,0,0,,,,,no_data
+Propantheline bromide,,0,0,,,,,no_data
+Proparacaine hydrochloride,,0,0,,,,,no_data
+Propidium iodide,,0,0,,,,,no_data
+Propofol,,0,0,,,,,no_data
+Propoxycaine hydrochloride,,0,0,,,,,no_data
+Propylthiouracil,,0,0,,,,,no_data
+Proscillaridin A,,0,0,,,,,no_data
+Prosultiamine,,0,0,,,,,no_data
+Prothionamide,,0,0,,,,,no_data
+Protriptyline hydrochloride,,0,0,,,,,no_data
+Pyrantel tartrate,,0,0,,,,,no_data
+Pyrazinamide,,0,0,,,,,no_data
+Pyricarbate,,0,0,,,,,no_data
+Pyridostigmine iodide,,0,0,,,,,no_data
+Pyridoxine hydrochloride,,0,0,,,,,no_data
+Pyrilamine maleate,,0,0,,,,,no_data
+Pyrimethamine,,0,0,,,,,no_data
+Pyrithyldione,,0,0,,,,,no_data
+Pyrvinium pamoate,,0,0,,,,,no_data
+Quatacaine,,0,0,,,,,no_data
+Quetiapine hemifumarate,,0,0,,,,,no_data
+Quinacrine dihydrochloride hydrate,CHEMBL7568,2,1,42.75,2.5,83.0,MIC,inactive_gt10
+Quinapril hydrochloride,,0,0,,,,,no_data
+Quinethazone,,0,0,,,,,no_data
+Quinidine hydrochloride monohydrate,,0,0,,,,,no_data
+Quinine ethyl carbonate,,0,0,,,,,no_data
+Quipazine dimaleate salt,,0,0,,,,,no_data
+R(-) Apomorphine hydrochloride hemihydrate,,0,0,,,,,no_data
+Rabeprazole Sodium salt,,0,0,,,,,no_data
+Racecadotril,,0,0,,,,,no_data
+Racepinephrine hydrochloride,,0,0,,,,,no_data
+Raclopride,,0,0,,,,,no_data
+Raloxifene hydrochloride,,0,0,,,,,no_data
+Raltitrexed,,0,0,,,,,no_data
+Ramipril,,0,0,,,,,no_data
+Ramosetron hydrochloride,,0,0,,,,,no_data
+Ranitidine hydrochloride,,0,0,,,,,no_data
+Ranolazine,,0,0,,,,,no_data
+Rasagiline,,0,0,,,,,no_data
+Rebamipide,,0,0,,,,,no_data
+Reboxetine mesylate,,0,0,,,,,no_data
+Remoxipride Hydrochloride,,0,0,,,,,no_data
+Repaglinide,,0,0,,,,,no_data
+Repirinast,,0,0,,,,,no_data
+Reserpine,,0,0,,,,,no_data
+Retinoic acid,,0,0,,,,,no_data
+Ribavirin,,0,0,,,,,no_data
+Riboflavine,,0,0,,,,,no_data
+Ribostamycin sulfate salt,,0,0,,,,,no_data
+Rifabutin,,0,0,,,,,no_data
+Rifampicin,,0,0,,,,,no_data
+Rifapentine,,0,0,,,,,no_data
+Rifaximin,,0,0,,,,,no_data
+Riluzole hydrochloride,,0,0,,,,,no_data
+Rimantadine Hydrochloride,,0,0,,,,,no_data
+Rimexolone,,0,0,,,,,no_data
+Rimonabant,,0,0,,,,,no_data
+Risedronic acid monohydrate,,0,0,,,,,no_data
+Risperidone,,0,0,,,,,no_data
+Ritodrine hydrochloride,,0,0,,,,,no_data
+Ritonavir,,0,0,,,,,no_data
+Rivastigmine,,0,0,,,,,no_data
+Rizatriptan benzoate,,0,0,,,,,no_data
+Rofecoxib,,0,0,,,,,no_data
+Rolipram,,0,0,,,,,no_data
+Ronidazole,,0,0,,,,,no_data
+Ropinirole hydrochloride,,0,0,,,,,no_data
+Rosiglitazone Hydrochloride,,0,0,,,,,no_data
+Roxatidine Acetate hydrochloride,,0,0,,,,,no_data
+Roxithromycin,,0,0,,,,,no_data
+Rufinamide,,0,0,,,,,no_data
+Rufloxacin,,0,0,,,,,no_data
+S(-)Eticlopride hydrochloride,,0,0,,,,,no_data
+S-(+)-ibuprofen,,0,0,,,,,no_data
+Safinamide,,0,0,,,,,no_data
+Salbutamol,,0,0,,,,,no_data
+Salinomycin sodium,,0,0,,,,,no_data
+Salmeterol,,0,0,,,,,no_data
+Sapropterin dihydrochloride,,0,0,,,,,no_data
+Saquinavir mesylate,,0,0,,,,,no_data
+Sarafloxacin,,0,0,,,,,no_data
+Sarpogrelate hydrochloride,,0,0,,,,,no_data
+Scopolamin-N-oxide hydrobromide,,0,0,,,,,no_data
+Scopolamine hydrochloride,,0,0,,,,,no_data
+Secnidazole,,0,0,,,,,no_data
+Selegiline hydrochloride,,0,0,,,,,no_data
+Seratrodast,,0,0,,,,,no_data
+Serotonin hydrochloride,,0,0,,,,,no_data
+Sertaconazole nitrate,,0,0,,,,,no_data
+Sertindole,,0,0,,,,,no_data
+Sertraline,,0,0,,,,,no_data
+Sibutramine hydrochloride,,0,0,,,,,no_data
+Sildenafil,,0,0,,,,,no_data
+Silodosin,,0,0,,,,,no_data
+Simvastatin,,0,0,,,,,no_data
+Sisomicin sulfate,,0,0,,,,,no_data
+Sobuzoxane,,0,0,,,,,no_data
+Sofalcone,,0,0,,,,,no_data
+Sotalol hydrochloride,,0,0,,,,,no_data
+Spaglumic acid,,0,0,,,,,no_data
+Sparfloxacin,,0,0,,,,,no_data
+Spectinomycin dihydrochloride,,0,0,,,,,no_data
+Spiperone,,0,0,,,,,no_data
+Spiramycin,,0,0,,,,,no_data
+Spironolactone,,0,0,,,,,no_data
+Stanozolol,,0,0,,,,,no_data
+Stavudine,,0,0,,,,,no_data
+Stiripentol,,0,0,,,,,no_data
+Streptomycin sulfate,CHEMBL372795,0,0,,,,,no_data
+Streptozotocin,,0,0,,,,,no_data
+Succinylsulfathiazole,,0,0,,,,,no_data
+Sulbactam,,0,0,,,,,no_data
+Sulbenicillin sodium salt,,0,0,,,,,no_data
+Sulconazole nitrate,,0,0,,,,,no_data
+Sulfabenzamide,,0,0,,,,,no_data
+Sulfacarbamide,,0,0,,,,,no_data
+Sulfacetamide sodic hydrate,,0,0,,,,,no_data
+Sulfachloropyridazine,,0,0,,,,,no_data
+Sulfadiazine,,0,0,,,,,no_data
+Sulfadimethoxine,,0,0,,,,,no_data
+Sulfadoxine,,0,0,,,,,no_data
+Sulfaguanidine,,0,0,,,,,no_data
+Sulfamerazine,,0,0,,,,,no_data
+Sulfameter,,0,0,,,,,no_data
+Sulfamethazine sodium salt,,0,0,,,,,no_data
+Sulfamethizole,,0,0,,,,,no_data
+Sulfamethoxazole,,0,0,,,,,no_data
+Sulfamethoxypyridazine,,0,0,,,,,no_data
+Sulfamonomethoxine,,0,0,,,,,no_data
+Sulfanilamide,,0,0,,,,,no_data
+Sulfaphenazole,,0,0,,,,,no_data
+Sulfapyridine,,0,0,,,,,no_data
+Sulfaquinoxaline sodium salt,,0,0,,,,,no_data
+Sulfasalazine,,0,0,,,,,no_data
+Sulfathiazole,,0,0,,,,,no_data
+Sulfinpyrazone,,0,0,,,,,no_data
+Sulfisomidine,,0,0,,,,,no_data
+Sulfisoxazole,,0,0,,,,,no_data
+Sulindac,,0,0,,,,,no_data
+Sulmazole,,0,0,,,,,no_data
+Suloctidil,,0,0,,,,,no_data
+Sulpiride,,0,0,,,,,no_data
+Sumatriptan succinate,,0,0,,,,,no_data
+Suplatast Tosylate,,0,0,,,,,no_data
+Suprofen,,0,0,,,,,no_data
+Suxibuzone,,0,0,,,,,no_data
+THIP Hydrochloride,,0,0,,,,,no_data
+Tacrine hydrochloride,,0,0,,,,,no_data
+Tacrolimus Monohydrate,,0,0,,,,,no_data
+Talampicillin hydrochloride,,0,0,,,,,no_data
+Tamoxifen citrate,CHEMBL83,1,1,32.2997,32.2997,32.2997,MIC,inactive_gt10
+Tandospirone,,0,0,,,,,no_data
+Tazobactam,,0,0,,,,,no_data
+Tegafur,,0,0,,,,,no_data
+Tegaserod maleate,,0,0,,,,,no_data
+Telenzepine dihydrochloride,,0,0,,,,,no_data
+Telmisartan,,0,0,,,,,no_data
+Temocapril hydrochloride,,0,0,,,,,no_data
+Temozolomide,,0,0,,,,,no_data
+Tenatoprazole,,0,0,,,,,no_data
+Tenoxicam,,0,0,,,,,no_data
+Terazosin hydrochloride,,0,0,,,,,no_data
+Terbinafine,CHEMBL822,3,3,10.7055,1.7156,13.3818,MIC,inactive_gt10
+Terbutaline hemisulfate,,0,0,,,,,no_data
+Terconazole,,0,0,,,,,no_data
+Terfenadine,,0,0,,,,,no_data
+Testosterone propionate,,0,0,,,,,no_data
+Tetrabenazine,,0,0,,,,,no_data
+Tetracaïne hydrochloride,,0,0,,,,,no_data
+Tetracycline hydrochloride,CHEMBL1440,0,0,,,,,no_data
+Tetraethylenepentamine pentahydrochloride,,0,0,,,,,no_data
+Tetrahydrozoline hydrochloride,,0,0,,,,,no_data
+Tetramisole hydrochloride,,0,0,,,,,no_data
+Thalidomide,,0,0,,,,,no_data
+Theobromine,,0,0,,,,,no_data
+Theophylline monohydrate,,0,0,,,,,no_data
+Thiamine hydrochloride,,0,0,,,,,no_data
+Thiamphenicol,,0,0,,,,,no_data
+Thiethylperazine dimalate,,0,0,,,,,no_data
+Thimerosal,,0,0,,,,,no_data
+Thiocolchicoside,,0,0,,,,,no_data
+Thioguanosine,,0,0,,,,,no_data
+Thioperamide maleate,,0,0,,,,,no_data
+Thioproperazine dimesylate,,0,0,,,,,no_data
+Thioridazine hydrochloride,,0,0,,,,,no_data
+Thiorphan,,0,0,,,,,no_data
+Thiostrepton,,0,0,,,,,no_data
+Thonzonium bromide,,0,0,,,,,no_data
+Thyrotropin-Releasing Hormone,,0,0,,,,,no_data
+Thyroxine (L),,0,0,,,,,no_data
+Tiabendazole,CHEMBL625,1,1,4968.9441,4968.9441,4968.9441,MIC,inactive_gt10
+Tiagabine hydrochloride,,0,0,,,,,no_data
+Tiapride hydrochloride,,0,0,,,,,no_data
+Tiaprofenic acid,,0,0,,,,,no_data
+Tiaramide Hydrochloride,,0,0,,,,,no_data
+Tibolone,,0,0,,,,,no_data
+Ticagrelor,,0,0,,,,,no_data
+Ticarcillin sodium,,0,0,,,,,no_data
+Ticlopidine hydrochloride,,0,0,,,,,no_data
+Tigecycline,,0,0,,,,,no_data
+Tiletamine hydrochloride,,0,0,,,,,no_data
+Timolol maleate salt,,0,0,,,,,no_data
+Timonacic,,0,0,,,,,no_data
+Tinidazole,,0,0,,,,,no_data
+Tinoridine hydrochloride,,0,0,,,,,no_data
+Tioconazole,,0,0,,,,,no_data
+Tioguanine,,0,0,,,,,no_data
+Tioxolone,,0,0,,,,,no_data
+"Tiratricol, 3,3',5-triiodothyroacetic acid",,0,0,,,,,no_data
+Tizanidine hydrochloride,,0,0,,,,,no_data
+Tobramycin,,0,0,,,,,no_data
+Tocainide hydrochloride,,0,0,,,,,no_data
+Todralazine hydrochloride,,0,0,,,,,no_data
+Tolazamide,,0,0,,,,,no_data
+Tolazoline hydrochloride,,0,0,,,,,no_data
+Tolbutamide,,0,0,,,,,no_data
+Tolcapone,,0,0,,,,,no_data
+Tolfenamic acid,,0,0,,,,,no_data
+Tolmetin sodium salt dihydrate,,0,0,,,,,no_data
+Tolnaftate,,0,0,,,,,no_data
+Tolonium chloride,,0,0,,,,,no_data
+Tolperisone hydrochloride,,0,0,,,,,no_data
+Tolterodine tartrate,,0,0,,,,,no_data
+Toltrazuril,,0,0,,,,,no_data
+Tomoxetine hydrochloride,,0,0,,,,,no_data
+Topiramate,,0,0,,,,,no_data
+Topotecan,CHEMBL84,0,0,,,,,no_data
+Toremifene,,0,0,,,,,no_data
+Torsemide,,0,0,,,,,no_data
+Tosufloxacin hydrochloride,,0,0,,,,,no_data
+Tracazolate hydrochloride,,0,0,,,,,no_data
+Tramadol hydrochloride,,0,0,,,,,no_data
+Trandolapril,,0,0,,,,,no_data
+Tranexamic acid,,0,0,,,,,no_data
+Tranilast,,0,0,,,,,no_data
+Tranylcypromine hydrochloride,,0,0,,,,,no_data
+Trapidil,,0,0,,,,,no_data
+Trazodone hydrochloride,,0,0,,,,,no_data
+Trehalose dihydrate,,0,0,,,,,no_data
+Tremorine dihydrochloride,,0,0,,,,,no_data
+Triamcinolone,,0,0,,,,,no_data
+Triamterene,,0,0,,,,,no_data
+Tribenoside,,0,0,,,,,no_data
+Trichlormethiazide,,0,0,,,,,no_data
+Triclabendazole,,0,0,,,,,no_data
+Triclosan,,0,0,,,,,no_data
+Tridihexethyl chloride,,0,0,,,,,no_data
+Trifluoperazine dihydrochloride,,0,0,,,,,no_data
+Triflupromazine hydrochloride,,0,0,,,,,no_data
+Trifluridine,,0,0,,,,,no_data
+Triflusal,,0,0,,,,,no_data
+"Trihexyphenidyl-D,L Hydrochloride",,0,0,,,,,no_data
+Trimebutine,,0,0,,,,,no_data
+Trimeprazine tartrate,,0,0,,,,,no_data
+Trimetazidine dihydrochloride,,0,0,,,,,no_data
+Trimethadione,,0,0,,,,,no_data
+Trimethobenzamide hydrochloride,,0,0,,,,,no_data
+Trimethoprim,,0,0,,,,,no_data
+Trimetozine,,0,0,,,,,no_data
+Trimipramine maleate salt,,0,0,,,,,no_data
+Trioxsalen,,0,0,,,,,no_data
+Tripamide,,0,0,,,,,no_data
+Tripelennamine hydrochloride,,0,0,,,,,no_data
+Triprolidine hydrochloride,,0,0,,,,,no_data
+Troglitazone,,0,0,,,,,no_data
+Troleandomycin,,0,0,,,,,no_data
+Trolox,,0,0,,,,,no_data
+Tropicamide,,0,0,,,,,no_data
+Tropisetron hydrochloride,,0,0,,,,,no_data
+Troxipide,,0,0,,,,,no_data
+Tulobuterol,,0,0,,,,,no_data
+Tulobuterol Hydrochloride,,0,0,,,,,no_data
+Tylosin,,0,0,,,,,no_data
+Tyloxapol,,0,0,,,,,no_data
+Ubenimex,,0,0,,,,,no_data
+Ufenamate,,0,0,,,,,no_data
+Urapidil hydrochloride,,0,0,,,,,no_data
+Urosiol,,0,0,,,,,no_data
+Valacyclovir hydrochloride,,0,0,,,,,no_data
+Valdecoxib,,0,0,,,,,no_data
+Valethamate bromide,,0,0,,,,,no_data
+Valganciclovir hydrochloride,,0,0,,,,,no_data
+Valproic acid,,0,0,,,,,no_data
+Valsartan,,0,0,,,,,no_data
+Vancomycin hydrochloride,CHEMBL262777,1,1,88.3203,88.3203,88.3203,MIC,inactive_gt10
+Vandetanib,,0,0,,,,,no_data
+Vardenafil,,0,0,,,,,no_data
+Vatalanib,,0,0,,,,,no_data
+Vecuronium bromide,,0,0,,,,,no_data
+Venlafaxine,,0,0,,,,,no_data
+Verapamil hydrochloride,,0,0,,,,,no_data
+Verteporfin,,0,0,,,,,no_data
+Vidarabine,,0,0,,,,,no_data
+Vigabatrin hydrochloride,,0,0,,,,,no_data
+Viloxazine hydrochloride,,0,0,,,,,no_data
+Vincamine,,0,0,,,,,no_data
+Vinpocetine,,0,0,,,,,no_data
+Viomycin sulfate,,0,0,,,,,no_data
+Voglibose,,0,0,,,,,no_data
+Vonoprazan,,0,0,,,,,no_data
+Voriconazole,CHEMBL638,13,8,0.3578,0.0429,75.0,IC50;MIC;MIC50,active_le10
+Vorinostat,,0,0,,,,,no_data
+Warfarin,,0,0,,,,,no_data
+Xamoterol hemifumarate,,0,0,,,,,no_data
+Xylazine,,0,0,,,,,no_data
+Xylometazoline hydrochloride,,0,0,,,,,no_data
+Yohimbine hydrochloride,,0,0,,,,,no_data
+Zafirlukast,,0,0,,,,,no_data
+Zalcitabine,,0,0,,,,,no_data
+Zaleplon,,0,0,,,,,no_data
+Zaltoprofen,,0,0,,,,,no_data
+Zanamivir,,0,0,,,,,no_data
+Zaprinast,,0,0,,,,,no_data
+Zardaverine,,0,0,,,,,no_data
+"Zidovudine, AZT",,0,0,,,,,no_data
+Zileuton,,0,0,,,,,no_data
+Zimelidine dihydrochloride monohydrate,,0,0,,,,,no_data
+Ziprasidone  Hydrochloride,,0,0,,,,,no_data
+Zoledronic acid hydrate,,0,0,,,,,no_data
+Zolmitriptan,,0,0,,,,,no_data
+Zomepirac sodium salt,,0,0,,,,,no_data
+Zonisamide,,0,0,,,,,no_data
+Zopiclone,,0,0,,,,,no_data
+Zotepine,,0,0,,,,,no_data
+Zoxazolamine,,0,0,,,,,no_data
+Zuclopenthixol dihydrochloride,,0,0,,,,,no_data

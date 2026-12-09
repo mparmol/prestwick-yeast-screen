@@ -1,0 +1,15 @@
+{
+ "retrieved": "2026-12-08",
+ "target": "CHEMBL361 (Saccharomyces cerevisiae, organism)",
+ "standard_types": [
+  "MIC",
+  "MIC50",
+  "MIC80",
+  "IC50",
+  "IC80",
+  "GI50"
+ ],
+ "n_activities": 4838,
+ "n_molecules": 3470,
+ "chembl_release": "ChEMBL_37"
+}

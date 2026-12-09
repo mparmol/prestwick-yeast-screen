@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use any part of this repository, please cite the article below."
 title: "Prestwick Yeast Screen — code, data and manuscript"
-version: "1.0.0"
-date-released: 2026-06-15
+version: "1.2.0"
+date-released: 2026-12-09
 type: dataset
 authors:
   - family-names: Parras-Moltó
@@ -17,6 +17,9 @@ identifiers:
   - description: "Concept DOI (all versions)"
     type: doi
     value: "10.5281/zenodo.20702473"
+  - description: "Version DOI (v1.2.0)"
+    type: doi
+    value: "10.5281/zenodo.25004050"
   - description: "Version DOI (v1.0.0)"
     type: doi
     value: "10.5281/zenodo.21506548"
@@ -32,11 +35,11 @@ keywords:
   - Monte Carlo simulation
 preferred-citation:
   type: article
-  title: "Triangulating compound effects in 96-well growth-curve phenotypic screens: a benchmarked, simulation-validated pipeline combining within-plate B-score correction, median-of-controls normalisation and linear mixed modelling"
+  title: "Calibrating hit calling in 96-well kinetic growth screens: a re-analysis of a yeast drug-library screen with positional correction and replicate-level inference"
   authors:
     - family-names: Parras-Moltó
       given-names: Marcos
     - family-names: García-Ríos
       given-names: Estéfani
   year: 2026
-  notes: "Manuscript under review; journal and DOI to be completed on acceptance."
+  notes: "Manuscript under review at PLOS ONE; DOI to be completed on acceptance."

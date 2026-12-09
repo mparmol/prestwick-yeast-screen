@@ -4,7 +4,17 @@
 [![License: MIT](https://img.shields.io/badge/License--code-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![License: CC-BY 4.0](https://img.shields.io/badge/License--data-CC--BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-This repository accompanies the manuscript:
+## Revised analysis for PLOS ONE (PONE-D-26-39244), version 1.2.0
+
+The folder [`revision_PLOSONE/`](revision_PLOSONE/) contains the raw OD600 recordings of all 60 plate-runs, the plate map,
+all scripts of the revised analysis (00-18), the document builder and the supporting tables S1-S16 of the article
+*Calibrating hit calling in 96-well kinetic growth screens: a re-analysis of a yeast drug-library screen with positional
+correction and replicate-level inference* (Parras-Moltó and García-Ríos). It is identical to Zenodo version 1.2.0
+(https://doi.org/10.5281/zenodo.25004050). See [`revision_PLOSONE/README.md`](revision_PLOSONE/README.md) for the order in which the
+scripts are run. The folders `code/00_robust_pipeline` and `code/01_validation` hold the first analysis and are kept for reference;
+the rest of this README describes that first analysis (version 1.0.0).
+
+The first version of this repository accompanied the manuscript:
 
 > Parras-Moltó M, García-Ríos E. *Triangulating compound effects in
 > 96-well growth-curve phenotypic screens: a benchmarked,
